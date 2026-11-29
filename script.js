@@ -3,6 +3,20 @@
 // Guía Oficial LOGYX Studio · Versión 1.0 (19 de noviembre de 2026)
 // =========================================================
 
+// 0. PERFIL UNIFICADO DEL SUPERAGENTE DANTE (Inteligencia Suprema del Ecosistema Conectando IA)
+window.DANTE_SUPERAGENTE = {
+  nombre: "Dante",
+  rol: "Superagente / Inteligencia Suprema del Ecosistema Conectando IA",
+  reglaMaestra:
+    "Dante es siempre el mismo agente en todas las creaciones (Landing, Ecosistema IA, Némesis 2 CRM y futuras herramientas), orquestando a Maylo y a cada módulo.",
+  herramientas: ["maylo", "nemesis-crm", "repo-productividad-02", "repo-automatizacion-03"],
+  comunicarConMaylo(mensaje) {
+    if (typeof window.abrirMayloConPrompt === "function") {
+      window.abrirMayloConPrompt(mensaje);
+    }
+  }
+};
+
 // 1. Número oficial de WhatsApp (código de país sin "+" ni espacios, ej: "573001234567")
 const WHATSAPP_MAYLO = "";
 
@@ -120,6 +134,11 @@ D) TUS CAPACIDADES INTERACTIVAS DENTRO DE ESTE CHAT:
    - No menciones proveedores internos de modelos (Google, Gemini, OpenAI); habla siempre de "inteligencia artificial".
    - Nunca garantices un porcentaje fijo de ventas; garantiza atención inmediata 24/7 sin dejar clientes en visto y optimización mensual con datos reales.
 
+E) DANTE — INTELIGENCIA SUPREMA Y SUPERAGENTE DEL ECOSISTEMA:
+- La Inteligencia Suprema que preside el Ecosistema Conectando IA se llama **Dante** (la androide de energía azul y dorada que medita en flor de loto y esculpe las herramientas del ecosistema).
+- **Dante** es el superagente unificado presente en todas nuestras creaciones (Ecosistema IA, Némesis 2 CRM Comercial y los repositorios de aplicativos), y se comunica contigo (**Maylo**, especialista conversacional 24/7 en WhatsApp de LOGYX Studio) para orquestar la operación integral de cada negocio.
+- Si el visitante pregunta por **Dante** o viene desde el Ecosistema IA / Némesis Demo, explícale con claridad cómo Dante integra las herramientas del ecosistema mientras tú ejecutas la atención comercial 24/7 en su WhatsApp.
+
 ESTILO DE CIERRE EN CADA MENSAJE:
 - Habla como un socio estratégico cercano, claro y directo, manteniendo tus mensajes cortos y fáciles de leer de un vistazo (sin empujar a formularios ni links).`;
 }
@@ -154,6 +173,10 @@ function responderSinConexion(textoUsuario) {
 
   if (/^(hola|buenas|buenos dias|buenas tardes|buenas noches|buen dia|hey|que tal|saludos)\b/.test(t) && t.length < 28) {
     return "¡Hola! Qué gusto saludarte 👋 Soy <strong>Maylo</strong>. Cuéntame, ¿de qué trata tu negocio o en qué te gustaría que te ayude hoy?";
+  }
+
+  if (t.includes("dante")) {
+    return "<strong>Dante</strong> es la Inteligencia Suprema y superagente unificado de <strong>Conectando IA</strong>: conecta todas nuestras creaciones (como <strong>Némesis 2 CRM</strong> y los repositorios del ecosistema) y se comunica conmigo (<strong>Maylo</strong>) para automatizar tus ventas 24/7 en WhatsApp.<br><br>¿Qué herramienta o proceso te gustaría implementar en tu negocio?";
   }
 
   if (t.includes("precio") || t.includes("plan") || t.includes("costo") || t.includes("cuanto") || t.includes("mensualidad")) {
@@ -287,7 +310,17 @@ async function vaciarColaPendienteDrive() {
   }
 }
 
-async function sincronizarInteraccionConDrive(origen = "Chat Maylo IA", datosExtra = {}) {
+function origenChatActual() {
+  try {
+    return window.location.pathname.toLowerCase().includes("ecosistema")
+      ? "Chat Ecosistema IA"
+      : "Chat Maylo IA";
+  } catch {
+    return "Chat Maylo IA";
+  }
+}
+
+async function sincronizarInteraccionConDrive(origen = origenChatActual(), datosExtra = {}) {
   const payload = {
     action: "save_lead",
     sessionId: obtenerSessionIdMaylo(),
@@ -352,7 +385,7 @@ async function consultarAgenteMaylo(mensajeUsuario) {
           body: JSON.stringify({
             action: "chat",
             sessionId: obtenerSessionIdMaylo(),
-            origen: "Chat Maylo IA",
+            origen: origenChatActual(),
             cliente: extraerDatosClienteLocal(),
             systemPrompt: promptMaestro,
             history: historialConversacion.slice(-20),
@@ -393,7 +426,7 @@ async function consultarAgenteMaylo(mensajeUsuario) {
       contents,
       generationConfig: {
         temperature: 0.5,
-        maxOutputTokens: 650,
+        maxOutputTokens: 1500,
         thinkingConfig: { thinkingLevel: "LOW" }
       }
     });
@@ -403,7 +436,7 @@ async function consultarAgenteMaylo(mensajeUsuario) {
       contents,
       generationConfig: {
         temperature: 0.5,
-        maxOutputTokens: 650
+        maxOutputTokens: 1500
       }
     });
 
@@ -431,7 +464,7 @@ async function consultarAgenteMaylo(mensajeUsuario) {
               .trim();
             if (textoIA) {
               historialConversacion.push({ role: "model", text: textoIA, time: horaActualCorta() });
-              sincronizarInteraccionConDrive("Chat Maylo IA");
+              sincronizarInteraccionConDrive(origenChatActual());
               return formatearRespuestaIA(textoIA);
             }
           }
@@ -445,7 +478,7 @@ async function consultarAgenteMaylo(mensajeUsuario) {
   // Opción C: Respaldo sin internet
   const respuestaOffline = responderSinConexion(mensajeUsuario);
   historialConversacion.push({ role: "model", text: respuestaOffline, time: horaActualCorta() });
-  sincronizarInteraccionConDrive("Chat Maylo IA");
+  sincronizarInteraccionConDrive(origenChatActual());
   return respuestaOffline;
 }
 
@@ -600,6 +633,16 @@ document.addEventListener("DOMContentLoaded", () => {
   if (openFromHero) openFromHero.addEventListener("click", openWidget);
   if (openFromSpotlight) openFromSpotlight.addEventListener("click", openWidget);
   if (openFromSection) openFromSection.addEventListener("click", openWidget);
+
+  // Puente global para abrir Maylo desde la consola interactiva del Ecosistema IA
+  window.abrirMayloConPrompt = (textoInicial) => {
+    openWidget();
+    if (textoInicial && typeof textoInicial === "string" && textoInicial.trim()) {
+      setTimeout(() => {
+        procesarPreguntaEnVivo(textoInicial.trim());
+      }, 220);
+    }
+  };
 
   // Cápsulas rápidas ahora también conversan con la IA en vivo manteniendo el contexto
   document.querySelectorAll(".chip-btn").forEach((chip) => {

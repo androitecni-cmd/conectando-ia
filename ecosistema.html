@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecosistema IA | Conectando IA — Arquitectura Comercial & Modelos Autónomos 24/7</title>
+  <meta name="description" content="Explora la arquitectura técnica del ecosistema Conectando IA + Maylo: modelos multimodales en cascada, verificación bancaria antifraude, prospección omnicanal y trazabilidad CRM en tiempo real." />
+
+  <!-- Tipografías con carácter editorial y telemetría técnica -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos del widget oficial + Dirección de Arte del Ecosistema -->
+  <link rel="stylesheet" href="styles.css?v=2.9" />
+  <link rel="stylesheet" href="ecosistema.css?v=2.2" />
+</head>
+<body class="eco-page">
+  <div class="eco-blueprint-lines" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       BARRA DE TELEMETRÍA SUPERIOR
+       ========================================================= -->
+  <header class="eco-topbar">
+    <div class="eco-topbar-inner">
+      <a href="index.html" class="eco-back-link">
+        <span aria-hidden="true">&larr;</span> Portada Conectando IA
+      </a>
+
+      <div class="eco-telemetry-pill">
+        <span class="eco-pulse-dot" aria-hidden="true"></span>
+        <span>ARQUITECTURA ACTIVA &bull; CASCADA MULTIMODAL 24/7 &bull; LATENCIA ~1.2S</span>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:0.65rem;">
+        <a href="#descargas-ecosistema" class="eco-back-link" style="border-color:rgba(16,185,129,0.55);color:#6ee7b7;">
+          &#11015; Demos &amp; Repos
+        </a>
+        <button type="button" class="eco-top-cta" data-open-maylo-eco="Hola Maylo, estoy explorando el Ecosistema IA y quiero diseñar la arquitectura para mi negocio.">
+          Hablar con el Núcleo IA &#8599;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. PORTADA ASIMÉTRICA DE INGENIERÍA
+         ========================================================= -->
+    <section class="eco-hero">
+      <div class="eco-wrap">
+        <div class="eco-hero-grid">
+          <div>
+            <span class="eco-kicker">CONECTANDO IA // ECOSISTEMA COMERCIAL &amp; COGNITIVO</span>
+            <h1 class="eco-title">
+              Donde la calle y los <span class="eco-serif-accent">modelos sofisticados</span> operan como un solo motor.
+            </h1>
+            <p class="eco-lead">
+              Más allá de un chatbot aislado: integramos prospección presencial de choque, inteligencia artificial multimodal en tu mismo WhatsApp Business, verificación bancaria antifraude y trazabilidad ejecutiva en tiempo real.
+            </p>
+
+            <div class="eco-hero-actions">
+              <a href="#arquitectura-scroll" class="eco-btn-solid">
+                Recorrer el núcleo en vivo
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+              </a>
+              <a href="#descargas-ecosistema" class="eco-btn-ghost eco-btn-jump-demos">
+                &#11015; Aplicativos &amp; Demos
+              </a>
+              <a href="#simulador-giros" class="eco-btn-ghost">
+                Simular mi giro comercial
+              </a>
+            </div>
+          </div>
+
+          <!-- Escenario holográfico técnico con activo propio Maylo 3D -->
+          <div class="eco-hero-stage">
+            <div class="eco-floating-spec eco-spec-tl">
+              <small>MOTOR DE RAZONAMIENTO</small>
+              3 Modelos en Cascada &bull; 0 Caídas
+            </div>
+
+            <svg class="eco-orbital-svg" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+              <circle cx="210" cy="210" r="195" stroke="rgba(0,229,255,0.18)" stroke-width="1" stroke-dasharray="4 8" />
+              <circle cx="210" cy="210" r="152" stroke="rgba(168,85,247,0.28)" stroke-width="1.2" />
+              <circle cx="210" cy="210" r="112" stroke="rgba(0,229,255,0.32)" stroke-width="1" stroke-dasharray="18 10" />
+              <circle cx="210" cy="15" r="5" fill="#00e5ff" />
+              <circle cx="362" cy="210" r="4" fill="#a855f7" />
+              <circle cx="58" cy="210" r="4" fill="#10b981" />
+            </svg>
+
+            <!-- DANTE: la androide inteligencia suprema del ecosistema.
+                 El video (fondo verde) se recorta con chroma key en canvas; termina sentada en flor de loto y NO se repite
+                 (solo vuelve a empezar al refrescar la página). Las esferas = herramientas del ecosistema. -->
+            <div class="eco-hero-maylo-wrap eco-dante-wrap" id="danteWrap">
+              <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+                <filter id="danteChromaFallback" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+                  <feColorMatrix type="matrix" values="1 0 0 0 0
+                          0.2 0.6 0.2 0 0
+                          0 0 1 0 0
+                          3.2 -3.2 3.2 0 1.26" />
+                </filter>
+              </svg>
+
+              <div class="dante-aura" aria-hidden="true"></div>
+
+              <div class="dante-rings" aria-hidden="true">
+                <span class="dante-ring dante-ring-1"></span>
+                <span class="dante-ring dante-ring-2"></span>
+                <span class="dante-ring dante-ring-3"></span>
+              </div>
+
+              <div class="dante-figure">
+                <video
+                  id="danteVideo"
+                  class="dante-video"
+                  src="assets/ia-suprema.mp4?v=1"
+                  autoplay
+                  muted
+                  playsinline
+                  preload="auto"
+                  aria-label="Dante, la inteligencia suprema del ecosistema"
+                ></video>
+                <canvas id="danteCanvas" class="dante-canvas" role="img" aria-label="Dante, la inteligencia suprema del ecosistema"></canvas>
+              </div>
+
+              <div class="dante-nameplate" id="danteNameplate" aria-hidden="true">
+                <small>INTELIGENCIA SUPREMA</small>
+                <strong>DANTE</strong>
+              </div>
+
+              <div class="dante-orbit" id="danteOrbit" aria-label="Herramientas del ecosistema"></div>
+            </div>
+
+            <div class="eco-floating-spec eco-spec-br">
+              <small>CANAL NATIVO SIN FRICCIÓN</small>
+              Tu mismo WhatsApp + Drive + Banco
+            </div>
+          </div>
+        </div>
+
+        <!-- Cifras editoriales limpias sin encerrar en cajitas repetidas -->
+        <div class="eco-metrics-ribbon">
+          <div class="eco-metric-col">
+            <div class="eco-metric-num">&lt; 1.4<span>s</span></div>
+            <div class="eco-metric-label">Respuesta natural procesando texto, notas de voz e imágenes simultáneamente.</div>
+          </div>
+          <div class="eco-metric-col">
+            <div class="eco-metric-num">3 <span>capas</span></div>
+            <div class="eco-metric-label">Arquitectura de modelos con respaldo inmediato para continuidad operativa 24/7.</div>
+          </div>
+          <div class="eco-metric-col">
+            <div class="eco-metric-num">4 <span>puentes</span></div>
+            <div class="eco-metric-label">Verificación bancaria real, Google Drive, Calendar y API de Conversiones Meta.</div>
+          </div>
+          <div class="eco-metric-col">
+            <div class="eco-metric-num">100<span>%</span></div>
+            <div class="eco-metric-label">Trazabilidad automática de usuarios y conversaciones hacia nuestro CRM ejecutivo.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2A. REPOSITORIOS & APLICATIVOS DESCARGABLES DEL ECOSISTEMA
+         Preparado para video individual por aplicativo + descarga en 1 clic
+         ========================================================= -->
+    <section class="eco-apps-section" id="descargas-ecosistema">
+      <div class="eco-wrap">
+        <div class="eco-section-intro">
+          <div>
+            <span class="eco-kicker">ECOSISTEMA DE HERRAMIENTAS // DESCARGA DIRECTA</span>
+            <h2>Prueba en tu equipo los <span class="eco-serif-accent">aplicativos</span> de nuestro ecosistema.</h2>
+          </div>
+          <p>
+            Explora nuestras herramientas operativas y repositorios listos para uso diario. Selecciona cada módulo para ver su presentación visual y descargar su edición demostrativa en un solo clic.
+          </p>
+        </div>
+
+        <div class="eco-apps-hub">
+          <!-- Riel izquierdo: catálogo escalable de aplicativos / repositorios -->
+          <div class="eco-apps-rail" id="ecoAppsRail" role="tablist" aria-label="Aplicativos descargables del ecosistema">
+            <!-- Renderizado dinámicamente desde APLICATIVOS_ECOSISTEMA en ecosistema.js -->
+          </div>
+
+          <!-- Escenario derecho: marco de video dedicado por app + ficha y botón de descarga -->
+          <div class="eco-app-stage" id="ecoAppStage" aria-live="polite">
+            <div class="eco-app-media-box" id="ecoAppMediaBox">
+              <!-- Aquí carga automáticamente el video individual del aplicativo (o vista holográfica mientras se publica el video) -->
+            </div>
+
+            <div class="eco-app-details">
+              <div class="eco-app-meta-top">
+                <span class="eco-app-status-pill" id="ecoAppStatusPill">DISPONIBLE AHORA</span>
+                <span class="eco-app-version" id="ecoAppVersion">v2.6 DEMO &bull; ZIP 1.2 MB</span>
+              </div>
+
+              <h3 class="eco-app-name" id="ecoAppName">Némesis 2 &middot; CRM Comercial</h3>
+              <p class="eco-app-desc" id="ecoAppDesc"></p>
+
+              <div class="eco-app-specs" id="ecoAppSpecs"></div>
+
+              <div class="eco-app-cta-row" id="ecoAppCtaRow"></div>
+
+              <p class="eco-app-footnote" id="ecoAppFootnote"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2B. ESCENA VIVA GUIADA POR SCROLL (4 FASES DEL ECOSISTEMA)
+         ========================================================= -->
+    <section class="eco-scroll-section" id="arquitectura-scroll">
+      <div class="eco-wrap">
+        <div class="eco-section-intro">
+          <div>
+            <span class="eco-kicker">RECORRIDO DE INGENIERÍA EN TIEMPO REAL</span>
+            <h2>Una arquitectura que <span class="eco-serif-accent">evoluciona</span> con cada interacción.</h2>
+          </div>
+          <p>
+            Desliza hacia abajo para inspeccionar cómo viaja cada oportunidad comercial desde el primer impacto hasta el cierre verificado y su registro en nuestro CRM.
+          </p>
+        </div>
+
+        <div class="eco-scrolly-grid">
+          <!-- Capítulos narrativos a la izquierda -->
+          <div class="eco-chapters">
+            <article class="eco-chapter is-active" data-phase="0">
+              <span class="eco-chapter-index">01 // CAPTACIÓN HÍBRIDA OMNICANAL</span>
+              <h3>Fuerza presencial en calle + tráfico digital sin fugas</h3>
+              <p>
+                Conectando IA rompe el límite digital: activamos eventos, ventas en frío, llamadas y pauta optimizada con Meta CAPI. Todo prospecto aterriza directo en tu propio número de WhatsApp Business y es atendido en el primer segundo, sea medianoche o festivo.
+              </p>
+              <div class="eco-chapter-tags">
+                <span>PROSPECCIÓN EN FRÍO</span>
+                <span>EVENTOS &amp; CALLE</span>
+                <span>META CAPI</span>
+                <span>MISMO WHATSAPP BUSINESS</span>
+              </div>
+            </article>
+
+            <article class="eco-chapter" data-phase="1">
+              <span class="eco-chapter-index">02 // CASCADA COGNITIVA MULTIMODAL</span>
+              <h3>Modelos sofisticados que escuchan audios y muestran tu stock</h3>
+              <p>
+                Cero menús robóticos de &ldquo;marca 1 o 2&rdquo;. Maylo comprende notas de voz largas, interpreta fotografías enviadas por el cliente, consulta referencias y tallas en tu Google Drive y sostiene decenas de negociaciones simultáneas con respaldo automático de tres modelos.
+              </p>
+              <div class="eco-chapter-tags">
+                <span>COMPRENSIÓN DE VOZ</span>
+                <span>VISIÓN DE IMÁGENES</span>
+                <span>CATÁLOGO DRIVE</span>
+                <span>FAILOVER 3 MODELOS</span>
+              </div>
+            </article>
+
+            <article class="eco-chapter" data-phase="2">
+              <span class="eco-chapter-index">03 // VERIFICACIÓN BANCARIA &amp; EJECUCIÓN</span>
+              <h3>Cierre blindado contra comprobantes falsos y agenda exacta</h3>
+              <p>
+                Cuando el cliente envía la captura de su transferencia, el ecosistema la contrasta contra el aviso real de tu banco antes de aprobar el despacho. Si tu operación trabaja por citas, asigna espacios libres en tiempo real sin cruces manuales.
+              </p>
+              <div class="eco-chapter-tags">
+                <span>AUDITORÍA BANCARIA REAL</span>
+                <span>CERO COMPROBANTES FALSOS</span>
+                <span>GOOGLE CALENDAR</span>
+                <span>ALERTAS AL EQUIPO</span>
+              </div>
+            </article>
+
+            <article class="eco-chapter" data-phase="3">
+              <span class="eco-chapter-index">04 // TELEMETRÍA EJECUTIVA &amp; CRM PROPIO</span>
+              <h3>Cada conversación transformada en inteligencia de ventas</h3>
+              <p>
+                Cada visitante queda estructurado como usuario con historial íntegro en la nube, alimentando nuestra consola CRM e informes mensuales escritos donde un especialista detecta objeciones reales, productos estrella y oportunidades de pauta, con blindaje legal incluido.
+              </p>
+              <div class="eco-chapter-tags">
+                <span>CRM SEGMENTADO EN VIVO</span>
+                <span>INFORME MENSUAL ESCRITO</span>
+                <span>BLINDAJE LEGAL LOGYX</span>
+                <span>2 MESES DE ADECUACIÓN</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Lienzo Técnico Sticky que reacciona al scroll -->
+          <div class="eco-sticky-viewport" aria-live="polite">
+            <div class="eco-reactor-top">
+              <span id="ecoPhaseBadge" class="eco-reactor-phase-badge">FASE 01 // CAPTACIÓN OMNICANAL</span>
+              <span>TELEMETRÍA: EN LÍNEA</span>
+            </div>
+
+            <div class="eco-reactor-diagram">
+              <svg class="eco-core-svg" viewBox="0 0 460 280" fill="none">
+                <!-- Conductos de datos animados -->
+                <path class="eco-conduit" d="M60 65 L230 140 L400 65" stroke="rgba(0,229,255,0.35)" stroke-width="1.4" />
+                <path class="eco-conduit" d="M60 215 L230 140 L400 215" stroke="rgba(168,85,247,0.35)" stroke-width="1.4" />
+
+                <!-- Anillos orbitales que rotan según el capítulo -->
+                <g id="ecoRingOuter" class="eco-ring-outer" stroke="#00e5ff">
+                  <circle cx="230" cy="140" r="86" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.75" />
+                  <circle cx="230" cy="54" r="5" fill="#00e5ff" />
+                </g>
+
+                <g id="ecoRingInner" class="eco-ring-inner" stroke="#a855f7">
+                  <circle cx="230" cy="140" r="56" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.8" />
+                  <circle cx="286" cy="140" r="4" fill="#a855f7" />
+                </g>
+
+                <!-- Núcleo central -->
+                <circle cx="230" cy="140" r="28" fill="rgba(4,15,36,0.95)" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" />
+                <circle id="ecoCorePulse" cx="230" cy="140" r="10" fill="#00e5ff" />
+                <text x="230" y="184" text-anchor="middle" fill="#f3f7ff" font-family="JetBrains Mono" font-size="10" font-weight="700">NÚCLEO MAYLO</text>
+
+                <!-- Nodo 01 -->
+                <g id="nodeFase1" class="eco-node-group active">
+                  <rect x="12" y="42" width="112" height="44" fill="#06142e" stroke="#00e5ff" stroke-width="1.4" />
+                  <text x="68" y="61" text-anchor="middle" fill="#00e5ff" font-family="JetBrains Mono" font-size="9" font-weight="700">01 CAPTACIÓN</text>
+                  <text x="68" y="76" text-anchor="middle" fill="#b8d4f4" font-family="JetBrains Mono" font-size="8">Calle + Meta CAPI</text>
+                </g>
+
+                <!-- Nodo 02 -->
+                <g id="nodeFase2" class="eco-node-group">
+                  <rect x="336" y="42" width="112" height="44" fill="#06142e" stroke="#38bdf8" stroke-width="1.4" />
+                  <text x="392" y="61" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono" font-size="9" font-weight="700">02 MULTIMODAL</text>
+                  <text x="392" y="76" text-anchor="middle" fill="#b8d4f4" font-family="JetBrains Mono" font-size="8">Voz + Fotos + Drive</text>
+                </g>
+
+                <!-- Nodo 03 -->
+                <g id="nodeFase3" class="eco-node-group">
+                  <rect x="12" y="194" width="112" height="44" fill="#06142e" stroke="#10b981" stroke-width="1.4" />
+                  <text x="68" y="213" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono" font-size="9" font-weight="700">03 VERIFICADOR</text>
+                  <text x="68" y="228" text-anchor="middle" fill="#b8d4f4" font-family="JetBrains Mono" font-size="8">Banco + Calendar</text>
+                </g>
+
+                <!-- Nodo 04 -->
+                <g id="nodeFase4" class="eco-node-group">
+                  <rect x="336" y="194" width="112" height="44" fill="#06142e" stroke="#a855f7" stroke-width="1.4" />
+                  <text x="392" y="213" text-anchor="middle" fill="#c084fc" font-family="JetBrains Mono" font-size="9" font-weight="700">04 CRM &amp; DATA</text>
+                  <text x="392" y="228" text-anchor="middle" fill="#b8d4f4" font-family="JetBrains Mono" font-size="8">Némesis + Informes</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="eco-live-console">
+              <div class="eco-console-title">
+                <span>REGISTRO DE PROTOCOLO EN TIEMPO REAL</span>
+                <span>ESTADO: ÓPTIMO</span>
+              </div>
+              <div class="eco-console-lines" id="ecoConsoleLines"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SIMULADOR ASIMÉTRICO POR GIRO + CALCULADORA DE VOLUMEN
+         ========================================================= -->
+    <section class="eco-matrix-section" id="simulador-giros">
+      <div class="eco-wrap">
+        <div class="eco-section-intro">
+          <div>
+            <span class="eco-kicker">CONFIGURADOR INTERACTIVO DE ARQUITECTURA</span>
+            <h2>Selecciona tu operación y <span class="eco-serif-accent">dimensiona</span> tu motor.</h2>
+          </div>
+          <p>
+            Pasa el cursor o selecciona tu tipo de negocio para encender los módulos exactos y calcular el plan óptimo según tus conversaciones diarias.
+          </p>
+        </div>
+
+        <div class="eco-matrix-layout">
+          <!-- Lista editorial interactiva (cero cards repetidas) -->
+          <div class="eco-sector-list" role="tablist" aria-label="Sectores comerciales">
+            <button type="button" class="eco-sector-row is-selected" data-sector="retail">
+              <span class="eco-sector-num">01</span>
+              <span>
+                <span class="eco-sector-name">Comercio &amp; Stock Físico</span>
+                <span class="eco-sector-sub">Tiendas, repuestos, calzado, moda, tecnología e inventario en tiempo real.</span>
+              </span>
+              <span class="eco-sector-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="eco-sector-row" data-sector="servicios">
+              <span class="eco-sector-num">02</span>
+              <span>
+                <span class="eco-sector-name">Clínicas, Servicios &amp; Agenda</span>
+                <span class="eco-sector-sub">Odontología, estética, talleres técnicos, consultorías y reservas 24/7.</span>
+              </span>
+              <span class="eco-sector-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="eco-sector-row" data-sector="distribucion">
+              <span class="eco-sector-num">03</span>
+              <span>
+                <span class="eco-sector-name">Distribución B2B &amp; Marcas de Terceros</span>
+                <span class="eco-sector-sub">Apertura de mercado en calle + eventos + cierre automatizado mayorista.</span>
+              </span>
+              <span class="eco-sector-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="eco-sector-row" data-sector="multisede">
+              <span class="eco-sector-num">04</span>
+              <span>
+                <span class="eco-sector-name">Alto Tráfico &amp; Multi-Sede</span>
+                <span class="eco-sector-sub">Múltiples sucursales o asistentes especializados (ventas, soporte y cartera).</span>
+              </span>
+              <span class="eco-sector-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+
+          <!-- Consola técnica derecha que se reconfigura al instante -->
+          <aside class="eco-blueprint-panel" aria-live="polite">
+            <div class="eco-bp-eyebrow" id="bpEyebrow">ARQUITECTURA 01 // COMERCIO &amp; STOCK FÍSICO</div>
+            <h3 class="eco-bp-title" id="bpTitle">Tiendas, Repuestos, Moda y Tecnología</h3>
+            <p class="eco-bp-flow" id="bpFlow">
+              Maylo recibe audios o fotos de referencia del cliente, busca tallas/modelos disponibles en tu catálogo de Google Drive, entrega cotización inmediata, valida el pago real en tu banco antes de despachar y coordina el domicilio 24/7.
+            </p>
+
+            <div class="eco-bp-modules" id="bpModules">
+              <span class="eco-bp-chip">Catálogo Google Drive</span>
+              <span class="eco-bp-chip">Verificación Bancaria Antifraude</span>
+              <span class="eco-bp-chip">Medición Meta CAPI</span>
+              <span class="eco-bp-chip">Fuerza Comercial Conectando IA</span>
+            </div>
+
+            <div class="eco-calc-box">
+              <div class="eco-calc-top">
+                <label for="ecoConvSlider">Conversaciones diarias estimadas</label>
+                <strong id="ecoConvValue">25 chats / día</strong>
+              </div>
+              <input type="range" id="ecoConvSlider" class="eco-slider" min="5" max="150" step="5" value="25" />
+              <div class="eco-calc-result">
+                <div class="eco-calc-stat">
+                  <small>Volumen IA estimado (~6 resp/chat)</small>
+                  <b id="ecoRespMes">4.500 resp/mes</b>
+                </div>
+                <div class="eco-calc-stat">
+                  <small>Plan sugerido desde el Mes 3</small>
+                  <b id="ecoPlanIdeal">Impulso &middot; $390.000/mes</b>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="eco-btn-solid" id="btnSimularSector" style="width:100%;justify-content:center;">
+              Simular esta arquitectura en vivo con Maylo &#8599;
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. EVIDENCIA AUDIOVISUAL PROPIA & PASO A ACCIÓN
+         ========================================================= -->
+    <section class="eco-showcase">
+      <div class="eco-wrap eco-showcase-grid">
+        <div class="eco-video-shell">
+          <video
+            src="assets/maylo-ventas-ia.mp4"
+            poster="assets/logo-conectando-ia.jpg"
+            controls
+            playsinline
+            preload="metadata"
+          >
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </div>
+
+        <div>
+          <span class="eco-kicker">DESPLIEGUE REAL EN TU OPERACIÓN</span>
+          <h2 class="eco-title" style="font-size:clamp(1.9rem,3.2vw,2.9rem);">
+            Construido para vender <span class="eco-serif-accent">sin ataduras</span> desde el día uno.
+          </h2>
+          <ul class="eco-closing-list">
+            <li><strong>Instalación con 2 meses de adecuación incluidos</strong> divididos en dos pagos ($1.000.000 al firmar y $1.000.000 al ver tu asistente operando con clientes reales).</li>
+            <li><strong>Opción de experiencia de prueba de 24 horas</strong> y cero cláusulas de permanencia.</li>
+            <li><strong>Control humano permanente:</strong> conservas tu app de WhatsApp Business, tus estados y puedes intervenir cualquier conversación cuando quieras.</li>
+          </ul>
+
+          <div class="eco-hero-actions">
+            <button type="button" class="eco-btn-solid" data-open-maylo-eco="Quiero agendar o diseñar la implementación del Ecosistema Conectando IA para mi empresa.">
+              Iniciar diagnóstico en vivo con Maylo
+            </button>
+            <a href="index.html#agendar" class="eco-btn-ghost">
+              Ir al formulario consultivo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="eco-footer">
+    <div class="eco-wrap eco-footer-inner">
+      <span>CONECTANDO IA // ECOSISTEMA COMERCIAL OMNICANAL + MAYLO IA (LOGYX STUDIO)</span>
+      <a href="index.html" style="color:var(--eco-cyan);">&larr; Volver a la página principal</a>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       WIDGET FLOTANTE CONECTADO EN VIVO AL MISMO PUENTE CRM DE NÉMESIS
+       ========================================================= -->
+  <div class="maylo-widget" id="mayloWidget">
+    <div class="maylo-panel" id="mayloPanel" aria-hidden="true">
+      <div class="maylo-panel-header">
+        <div class="wa-avatar wa-avatar-img">
+          <img src="assets/maylo.png" alt="Maylo IA" />
+        </div>
+        <div class="wa-title">
+          <strong>Maylo &bull; Núcleo Ecosistema IA</strong>
+          <span id="mayloWidgetStatus">En línea &bull; Consultor IA 24/7</span>
+        </div>
+        <button type="button" class="maylo-close" id="mayloCloseBtn" aria-label="Cerrar chat de Maylo">&times;</button>
+      </div>
+
+      <div class="maylo-panel-body" id="mayloWidgetBody" aria-live="polite"></div>
+
+      <div class="maylo-quick-prompts" id="mayloQuickPrompts">
+        <button type="button" class="chip-btn" data-scenario="como_ayudas">Arquitectura para mi negocio</button>
+        <button type="button" class="chip-btn" data-scenario="planes">Planes y volúmenes</button>
+        <button type="button" class="chip-btn" data-scenario="adecuacion">2 meses de adecuación</button>
+        <button type="button" class="chip-btn" data-scenario="retail">Simulación en vivo</button>
+      </div>
+
+      <form class="maylo-input-bar" id="mayloChatForm" autocomplete="off">
+        <input
+          type="text"
+          id="mayloChatInput"
+          class="maylo-chat-input"
+          placeholder="Pregunta o simula tu negocio con Maylo..."
+          aria-label="Escribe tu pregunta a Maylo"
+        />
+        <button type="submit" class="maylo-send-btn" id="mayloSendBtn" aria-label="Enviar mensaje">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+
+      <div class="maylo-panel-footer">
+        <a href="index.html#agendar" class="btn-wa-direct" id="mayloWhatsappLink">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>Agendar implementación consultiva</span>
+        </a>
+      </div>
+    </div>
+
+    <button type="button" class="maylo-fab" id="mayloFab" aria-expanded="false" aria-controls="mayloPanel">
+      <span class="maylo-fab-dot" aria-hidden="true"></span>
+      <span class="maylo-fab-avatar maylo-fab-avatar-img">
+        <img src="assets/maylo.png" alt="Maylo IA" />
+      </span>
+      <span class="maylo-fab-label">
+        <strong>Maylo IA</strong>
+        <small>Núcleo en vivo</small>
+      </span>
+    </button>
+  </div>
+
+  <script src="maylo-key.local.js"></script>
+  <script src="script.js?v=2.9"></script>
+  <script src="ecosistema.js?v=2.2"></script>
+</body>
+</html>

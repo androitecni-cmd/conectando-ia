@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Némesis · CRM (Versión Demo)</title>
+  <link rel="icon" type="image/png" href="logo-nav.png">
+  <link rel="stylesheet" href="styles.css?v=demo6">
+</head>
+<body data-estado="listo">
+  <header>
+    <div class="bloque-marca">
+      <h1 class="marca">
+        <img src="logo-nav.png" onerror="this.onerror=null;this.src='logo.png'" alt="Logo Némesis" class="logo-marca">
+        <span class="texto-marca">
+          <span class="titulo-marca">Némesis</span>
+          <span class="subtitulo-marca">CRM · DEMO</span>
+        </span>
+      </h1>
+    </div>
+    <nav>
+      <button data-vista="panel" class="activo">
+        <svg class="ico-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Panel</span>
+      </button>
+      <button data-vista="clientes">
+        <svg class="ico-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Clientes (20)</span>
+      </button>
+      <button data-vista="pendientes">
+        <svg class="ico-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="18" rx="2"/><path d="M9 2h6v4H9z"/><path d="m9 13 2 2 4-4"/></svg>
+        <span>Pendientes</span>
+      </button>
+      <button data-vista="landing">
+        <svg class="ico-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>Landing IA</span>
+        <span class="tag-pro">DEMO</span>
+      </button>
+      <button data-vista="equipo">
+        <svg class="ico-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>Equipo</span>
+        <span class="tag-pro">DEMO</span>
+      </button>
+    </nav>
+    <div class="acciones-cab">
+      <span class="badge-demo-cab" title="Demostración visual desconectada con datos ficticios">🧪 MODO DEMO</span>
+      <button id="btnConfigurar" class="btn-icono-cab" data-vista="configurar" title="Temas y Configuración">
+        <svg class="ico-herradura" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06-.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06-.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+      </button>
+      <button id="btnTeclado" class="estado-adb" title="Ver marcador telefónico (modo demostración)">
+        <span class="punto off"></span>
+        <span>📱 Celular: Modo Demo</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido"></main>
+
+  <button id="nuevoCliente" class="flotante flotante-bloqueado" data-bloqueo-demo="nuevo-cliente" title="Función bloqueada en versión de prueba">🔒 + Nuevo cliente</button>
+
+  <!-- Teclado telefónico visual (sin conexión real en Demo) -->
+  <dialog id="dlgMarcador">
+    <form id="formMarcador" class="rejilla">
+      <h2 class="ancho">📞 Marcador Telefónico (Vista Demo)</h2>
+      <label class="ancho">Número de prueba
+        <input id="inputMarcador" name="numero" type="tel" placeholder="Ej.: 300 555 0101" autocomplete="off">
+      </label>
+      <div class="teclado ancho" id="tecladoNum">
+        <button type="button" data-tecla="1">1</button><button type="button" data-tecla="2">2</button><button type="button" data-tecla="3">3</button>
+        <button type="button" data-tecla="4">4</button><button type="button" data-tecla="5">5</button><button type="button" data-tecla="6">6</button>
+        <button type="button" data-tecla="7">7</button><button type="button" data-tecla="8">8</button><button type="button" data-tecla="9">9</button>
+        <button type="button" data-tecla="*">*</button><button type="button" data-tecla="0">0</button><button type="button" data-tecla="#">#</button>
+      </div>
+      <div class="botones ancho derecha-alineado">
+        <button type="button" id="cerrarMarcador">Cerrar</button>
+        <button type="submit" class="btn-bloqueado">🔒 Llamar (Pro)</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Modal informativo de Funciones Bloqueadas en la Versión de Prueba -->
+  <dialog id="dlgBloqueoDemo">
+    <div class="modal-demo-contenido">
+      <div class="modal-demo-icono" id="iconoBloqueoDemo">🔒</div>
+      <span class="pill-demo-modal">VERSIÓN DEMO · ACCESO LIMITADO</span>
+      <h2 id="tituloBloqueoDemo">Función exclusiva de la versión completa</h2>
+      <p id="descBloqueoDemo" class="modal-demo-desc"></p>
+      <div class="modal-demo-beneficios">
+        <strong>✨ En Némesis 2 Versión Completa dispones de:</strong>
+        <ul>
+          <li>✅ Registro, edición y gestión ilimitada de tus propios clientes.</li>
+          <li>✅ Integración y sincronización con tu propio <b>Google Sheets / Drive</b> e importación CSV/JSON.</li>
+          <li>✅ <b>Telefonía real desde tu celular:</b> marcación directa por USB/Wi-Fi y calificación en 1 clic.</li>
+          <li>✅ <b>Panel de Equipo en la Nube + Landing IA</b> activos en tiempo real.</li>
+        </ul>
+      </div>
+      <div class="botones derecha-alineado" style="margin-top:16px;">
+        <button type="button" id="btnCerrarBloqueoDemo" class="primario">Entendido · Seguir viendo Demo</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="firebase-config.js?v=demo4"></script>
+  <script src="datos.js?v=demo4"></script>
+  <script src="nube.js?v=demo4"></script>
+  <script src="app.js?v=demo4"></script>
+</body>
+</html>

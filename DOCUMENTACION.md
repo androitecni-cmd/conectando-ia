@@ -1,4 +1,4 @@
-# Documentación del Proyecto — Landing Page Conectando IA
+﻿# Documentación del Proyecto — Landing Page Conectando IA
 
 **Proyecto:** Landing Page Oficial de **Conectando IA** (`conectandoia.com`)  
 **Carpeta local única oficial:** `d:\IA\Landing page`  
@@ -160,6 +160,10 @@ Todos los colores principales están centralizados en `:root` al inicio de `styl
   - **Scroll al inicio del mensaje:** cada respuesta nueva de Maylo alinea el comienzo del texto en pantalla para leer de arriba hacia abajo.
   - **Respuestas breves e interactivas:** tope ajustado a `650` tokens y prompt de consultoría paso a paso (2 a 4 líneas cortas estilo WhatsApp; 1 a 2 líneas al saludar).
   - **Unificación definitiva:** se consolidaron todos los archivos en `d:\IA\Landing page` como única carpeta oficial y se eliminó la copia duplicada `d:\IA\mailo\Landing_page`.
+- **Ajuste 2.8 — Nueva Página `ecosistema.html` ("Ingeniería Luminosa" — 26 nov 2026):**
+  - Respaldo previo intacto en `checkpoints/checkpoint-7/`.
+  - Botones de acceso **`Ecosistema IA ↗`** y **`Explorar Ecosistema IA`** integrados en la barra superior y portada de `index.html` sin alterar los textos aprobados.
+  - Nueva página `ecosistema.html` + `ecosistema.css` + `ecosistema.js` aplicando dirección de arte editorial/técnica (`Syne` + `Instrument Serif` + `JetBrains Mono`), núcleo holográfico guiado por scroll en 4 capítulos, simulador asimétrico por giro comercial con calculadora oficial de volumen/planes en vivo y conexión directa con Maylo + CRM de Némesis (`origen: "Chat Ecosistema IA"`).
 
 ---
 
@@ -172,3 +176,17 @@ Todos los colores principales están centralizados en `:root` al inicio de `styl
   - Cada visitante que interactúa con **Maylo** o envía el **formulario inferior** queda creado automáticamente como usuario (por `ID Sesion` / teléfono sin duplicar filas) con sus datos (`Dueño`, `Nombre`, `Teléfono/WhatsApp`, `Correo`, `Ciudad`, `Nicho`, `Estado`) más su **conversación completa** (texto legible y JSON estructurado con horas).
   - **URL activa del puente Apps Script (`geminiProxyUrl`):** `https://script.google.com/macros/s/AKfycbyW3b4Ymb7cyT6-PwBme1zBkm07rPQD8088SSPQ95zqumaSMrd8l8m6Sd8P0HDU20vN/exec`
 - **Pestaña en Némesis 2 completada:** botón **`Landing Page`** (exclusivo de Administrador) conectado directamente al puente y a `CRM Landing Page` para ver usuarios creados y todas sus interacciones con Maylo.
+
+---
+
+## 8. DANTE — Superagente / Inteligencia Suprema del Ecosistema (28 nov 2026)
+
+- **Decisión del dueño:** la androide se llama **siempre Dante**. Es el **mismo agente en todas las creaciones** (Landing, Ecosistema, Némesis CRM y futuras herramientas) para formar **un solo superagente**.
+- **Relación con Maylo:** Maylo (LOGYX Studio) sigue siendo el agente conversacional de WhatsApp/chat; **Dante se comunica con Maylo y lo orquesta** (no lo reemplaza).
+- **Perfil compartido:** `assets/dante-perfil.json` (copia espejo en `d:\IA\mailo\DANTE_PERFIL.json`).
+- **Hero del Ecosistema (`ecosistema.html`):** reemplaza el video de Maylo por `assets/ia-suprema.mp4` (12 s, 1280x720, fondo verde).
+  - Chroma key en `<canvas>` (`ecosistema.js` sección 5) que conserva los tonos cian/azul/dorado; si el navegador bloquea el canvas (archivo suelto `file://`) usa el filtro SVG de respaldo.
+  - **No se repite:** termina sentada en flor de loto y se queda así; solo reinicia al refrescar la página.
+  - Mientras «esculpe», van apareciendo **esferas (una por herramienta)** que orbitan y son accesos directos (Némesis CRM, Repo #02, Repo #03 y Maylo IA).
+  - En la etapa de loto nacen los **aros de luz** que circulan, y aparece la placa **DANTE · INTELIGENCIA SUPREMA**.
+- **Cómo agregar una herramienta nueva:** añadir un objeto a `APLICATIVOS_ECOSISTEMA` en `ecosistema.js`; su esfera aparece sola en la órbita.

@@ -220,6 +220,51 @@ img, video {
   color: var(--text-primary);
 }
 
+/* Botón y píldora de acceso al Ecosistema IA */
+.nav-eco-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #e0f7ff !important;
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.14), rgba(168, 85, 247, 0.18));
+  border: 1px solid rgba(0, 210, 255, 0.48);
+  box-shadow: 0 0 18px rgba(0, 210, 255, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-eco-pill:hover {
+  transform: translateY(-1px);
+  border-color: #00d2ff;
+  box-shadow: 0 0 24px rgba(0, 210, 255, 0.38);
+}
+
+.btn-eco {
+  position: relative;
+  background: linear-gradient(135deg, rgba(8, 22, 54, 0.94), rgba(20, 16, 56, 0.94));
+  color: #f4f8ff;
+  border: 1px solid rgba(0, 210, 255, 0.55);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 24px rgba(0, 210, 255, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.btn-eco:hover {
+  transform: translateY(-2px);
+  border-color: #7df9ff;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 0 32px rgba(0, 210, 255, 0.42);
+}
+
+.eco-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00d2ff;
+  box-shadow: 0 0 10px #00d2ff;
+}
+
 .btn-outline:hover {
   background: rgba(0, 210, 255, 0.1);
   transform: translateY(-2px);

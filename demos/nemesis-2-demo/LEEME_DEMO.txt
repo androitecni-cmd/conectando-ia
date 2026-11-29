@@ -1,0 +1,28 @@
+================================================================
+  NÉMESIS 2 · CRM COMERCIAL (VERSIÓN DE PRUEBA / DEMO)
+================================================================
+
+¡Gracias por probar Némesis 2!
+
+CÓMO INICIAR LA DEMO (SIN INSTALACIÓN):
+1. Extrae todos los archivos de esta carpeta en tu computador.
+2. Haz doble clic en "Abrir_Nemesis_Demo.bat" (o abre "index.html"
+   directamente en Google Chrome, Edge o tu navegador favorito).
+
+QUÉ PUEDES PROBAR EN ESTA VERSIÓN DEMO:
+- Explorar el Panel de métricas y embudo comercial por nichos.
+- Navegar, buscar y filtrar los 20 clientes ficticios incluidos.
+- Abrir la ficha de cualquier prospecto, hacer doble clic en su
+  dirección para abrir Google Maps, y registrar notas o cambios
+  de estado de llamada de prueba.
+- Revisar la agenda inteligente en la pestaña "Pendientes".
+- Probar en vivo los 5 temas visuales en Configuración (Engranaje).
+- Restaurar los 20 clientes ficticios originales en cualquier momento.
+
+FUNCIONES RESERVADAS PARA LA VERSIÓN COMPLETA (BLOQUEADAS 🔒):
+- Agregar clientes propios o editar/eliminar la base demostrativa.
+- Conectar o importar tu propio CRM (Google Sheets, Google Drive,
+  archivos CSV o copias JSON) y exportar bases de datos.
+- Marcación telefónica real por hardware USB/ADB desde celular.
+- Panel de Equipo Multiusuario en la nube y pestaña Landing IA.
+================================================================
