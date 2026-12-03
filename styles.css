@@ -221,13 +221,16 @@ img, video {
 }
 
 /* Botón y píldora de acceso al Ecosistema IA */
-.nav-eco-pill {
+.nav-links a.nav-eco-pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.32rem;
-  padding: 0.42rem 0.9rem;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.25rem;
   border-radius: 999px;
-  font-size: 0.84rem;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  white-space: nowrap;
   font-weight: 700;
   letter-spacing: 0.02em;
   color: #e0f7ff !important;
@@ -237,7 +240,7 @@ img, video {
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.nav-eco-pill:hover {
+.nav-links a.nav-eco-pill:hover {
   transform: translateY(-1px);
   border-color: #00d2ff;
   box-shadow: 0 0 24px rgba(0, 210, 255, 0.38);
@@ -1023,6 +1026,7 @@ img, video {
   flex-direction: column;
   align-items: flex-end;
   gap: 0.85rem;
+  pointer-events: none;
 }
 
 .maylo-panel {
@@ -1301,6 +1305,7 @@ img, video {
   color: var(--text-primary);
   font-family: inherit;
   cursor: pointer;
+  pointer-events: auto;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 22px rgba(0, 210, 255, 0.28);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -1383,12 +1388,12 @@ img, video {
   pointer-events: none;
 }
 
-.nav-links a:not(.btn) {
+.nav-links a:not(.btn):not(.nav-eco-pill) {
   position: relative;
   padding: 0.25rem 0;
 }
 
-.nav-links a:not(.btn)::after {
+.nav-links a:not(.btn):not(.nav-eco-pill)::after {
   content: "";
   position: absolute;
   left: 0;
@@ -1403,12 +1408,12 @@ img, video {
   box-shadow: 0 0 10px var(--cyan);
 }
 
-.nav-links a:not(.btn):hover::after,
-.nav-links a.active:not(.btn)::after {
+.nav-links a:not(.btn):not(.nav-eco-pill):hover::after,
+.nav-links a.active:not(.btn):not(.nav-eco-pill)::after {
   transform: scaleX(1);
 }
 
-.nav-links a.active:not(.btn) {
+.nav-links a.active:not(.btn):not(.nav-eco-pill) {
   color: var(--text-primary);
   text-shadow: 0 0 12px rgba(0, 210, 255, 0.45);
 }
