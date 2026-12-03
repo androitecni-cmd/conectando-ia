@@ -2,7 +2,7 @@
 
 **Proyecto:** Landing Page Oficial de **Conectando IA** (`conectandoia.com`)  
 **Carpeta local única oficial:** `d:\IA\Landing page`  
-**Última actualización:** 26 de noviembre de 2026  
+**Última actualización:** 3 de diciembre de 2026  
 
 ---
 
@@ -188,5 +188,18 @@ Todos los colores principales están centralizados en `:root` al inicio de `styl
   - Chroma key en `<canvas>` (`ecosistema.js` sección 5) que conserva los tonos cian/azul/dorado; si el navegador bloquea el canvas (archivo suelto `file://`) usa el filtro SVG de respaldo.
   - **No se repite:** termina sentada en flor de loto y se queda así; solo reinicia al refrescar la página.
   - Mientras «esculpe», van apareciendo **esferas (una por herramienta)** que orbitan y son accesos directos (Némesis CRM, Repo #02, Repo #03 y Maylo IA).
-  - En la etapa de loto nacen los **aros de luz** que circulan, y aparece la placa **DANTE · INTELIGENCIA SUPREMA**.
-- **Cómo agregar una herramienta nueva:** añadir un objeto a `APLICATIVOS_ECOSISTEMA` en `ecosistema.js`; su esfera aparece sola en la órbita.
+    - En la etapa de loto nacen los **aros de luz** que circulan, y aparece la placa **DANTE · INTELIGENCIA SUPREMA**.
+- **Estado actual de publicación:** versión `Checkpoint 11 / Ajuste 3.0` (`v=2.8`) **publicada en GitHub Pages** (`https://androitecni-cmd.github.io/conectando-ia/ecosistema.html`).
+
+---
+
+## 9. Ajuste 3.0 y Checkpoints 10–11 — Fluidez de Dante, Maylo Módulo 02 y Demo Local de Social Link (1–3 dic 2026 · Publicado)
+
+- **Respaldos locales:** `checkpoints/checkpoint-10/` y `checkpoints/checkpoint-11/`.
+- **Optimización de rendimiento en `ecosistema.css` y `ecosistema.js` (`?v=2.8`):** se mantuvo el video oficial `assets/ia-suprema.mp4` sin cambiarlo por imagen fija, eliminando el lag y el bloqueo de selección sobre las esferas de Dante:
+  - El bucle `<canvas>` corre a `420px` (~30 FPS durante el video), se detiene al llegar al cuadro final y releva al video por la imagen transparente pre-recortada `assets/dante-loto.png` (0% de consumo mientras giran los aros).
+  - Aros de luz reescritos en 2D acelerado por GPU, pausa de la órbita únicamente cuando el cursor (o foco) está sobre alguno de los 3 íconos (**Némesis CRM**, **Maylo IA** o **Social Link**), etiquetas siempre visibles, `pointer-events: none` en las tarjetas flotantes y en el contenedor invisible del chat flotante de Maylo (`.maylo-widget`) para que nunca intercepten clics, e íconos optimizados `192×192` (`assets/icon-*.png`).
+- **Centro de Descargas del Ecosistema (`ecosistema.js` + `assets/logo-social-link.png`):**
+  - **Módulo 02 (`maylo-ia`):** Ficha técnica de **Maylo IA** con especificaciones de sus 3 modelos en cascada y botón **`Solicitar Demo de 24 Horas`**.
+  - **Módulo 03 (`social-link`):** Demo interactiva **100% local y aislada** en `demos/social-link-demo/` y `descargas/Social_Link_Demo.zip` (`311 KB`), con datos ficticios de prueba guardados solo en `localStorage`, alarma sonora de prueba funcional (`8:00 AM / -24h`), sin nube/red ni botón de compartir, y opciones de CRM / Google Drive / CSV **visibles pero deshabilitadas**.
+- **Cómo agregar una herramienta nueva:** añadir un objeto a `APLICATIVOS_ECOSISTEMA` en `ecosistema.js`; su esfera aparece sola en la órbita de Dante.

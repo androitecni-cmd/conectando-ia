@@ -1,0 +1,30 @@
+================================================================
+  SOCIAL LINK · ORGANIZACIÓN FAMILIAR (VERSIÓN DEMO LOCAL)
+================================================================
+
+¡Gracias por probar Social Link!
+
+CÓMO INICIAR LA DEMO (SIN INSTALACIÓN):
+1. Extrae todos los archivos de esta carpeta en tu computador.
+2. Haz doble clic en "Abrir_Social_Link_Demo.bat" (o abre "index.html"
+   directamente en Google Chrome, Edge o tu navegador favorito).
+
+QUÉ PUEDES PROBAR EN ESTA VERSIÓN DEMO:
+- Explorar los perfiles demostrativos de Mamá y Carlos con sus
+  necesidades y pantallas individuales completas.
+- Visualizar el tablero "Por Miembros de la Familia" con datos
+  ficticios de prueba (vista individual por integrante y comparativa).
+- Crear, editar, reasignar y completar tareas de prueba guardadas
+  únicamente en el almacenamiento local de tu navegador.
+- Programar el turno rotativo quincenal (+15 días) con rotación
+  automática al siguiente familiar.
+- Probar en vivo la alarma sonora persistente (-24h y 8:00 AM)
+  con el botón "🔔 Probar Alarma".
+- Restaurar los datos de prueba originales en cualquier momento.
+
+FUNCIONES DESHABILITADAS EN ESTA DEMO (SOLO VERSIÓN COMPLETA 🔒):
+- Sincronización en tiempo real en la nube entre dispositivos.
+- Conexión y respaldo automático en CRM de Google Drive.
+- Exportación de base de datos en CSV y enlace para compartir.
+- Acceso cifrado con contraseñas personales por integrante.
+================================================================

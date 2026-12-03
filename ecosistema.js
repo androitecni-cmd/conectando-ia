@@ -309,7 +309,7 @@ document.addEventListener("DOMContentLoaded", () => {
       // Cuando tengas listo el video del personaje de Némesis, pon aquí la ruta (ej: "assets/nemesis-animado.mp4")
       videoSrc: "",
       videoChromaVerde: false,
-      logoSrc: "assets/logo-nemesis.png",
+      logoSrc: "assets/icon-nemesis.png",
       etiquetaEscenario: "NÉMESIS CRM · DEMO INTERACTIVA LISTA PARA DESCARGAR",
       descripcion:
         "Sistema ágil de control comercial y seguimiento de clientes por estados y nichos. Descarga la versión demostrativa con 20 negocios ficticios precargados, 5 temas visuales dinámicos y entorno 100% desconectado listo para abrir en tu computador sin instalar nada.",
@@ -328,56 +328,65 @@ document.addEventListener("DOMContentLoaded", () => {
         "Hola Maylo, acabo de ver la Demo de Némesis 2 CRM en el Ecosistema y quiero conocer cómo adquirir o implementar la versión completa para mi negocio."
     },
     {
-      id: "repo-productividad-02",
+      id: "maylo-ia",
       indice: "02",
-      nombre: "Próximo Aplicativo Operativo",
-      categoria: "Herramienta descargable de uso diario · Ecosistema Conectando IA",
-      disponible: false,
-      estadoTexto: "PRÓXIMAMENTE",
-      version: "REPOSITORIO #02 · EN PREPARACIÓN AUDIOVISUAL",
+      nombre: "Maylo IA · Empleado Digital 24/7",
+      categoria: "Atención multimodal en tu WhatsApp Business + opción demo de 24 horas",
+      disponible: true,
+      estadoTexto: "DEMO 24H",
+      version: "PRESENTACIÓN TÉCNICA · WHATSAPP BUSINESS · 3 MODELOS IA",
       videoSrc: "",
       videoChromaVerde: false,
-      logoSrc: "assets/maylo.png",
-      etiquetaEscenario: "ESPACIO RESERVADO PARA VIDEO Y DESCARGA DEL REPO #02",
+      logoSrc: "assets/icon-maylo.png",
+      etiquetaEscenario: "MAYLO IA · CASCADA MULTIMODAL 24/7 + DEMO 24 HORAS",
       descripcion:
-        "Estamos preparando e integrando nuevas herramientas gratuitas y demostrativas de código curado para tareas diarias de inventario, productividad y control operativo, cada una acompañada de su propia guía visual.",
+        "Asistente comercial de lenguaje natural (desarrollado por LOGYX Studio y distribuido por Conectando IA) conectado a tu mismo número de WhatsApp Business sin perder tu app ni tus estados. Comprende texto, notas de voz y fotografías, consulta tu catálogo en Google Drive, verifica pagos bancarios reales contra fraudes y agenda citas con respaldo automático de 3 modelos IA.",
       especificaciones: [
-        "Descarga Directa desde esta Consola",
-        "Guía en Video Dedicada",
-        "Listo para Uso Diario"
+        "3 Modelos IA en Cascada",
+        "Voz, Fotos y Catálogo Drive",
+        "Verificación Bancaria Real",
+        "Opción Demo de 24 Horas",
+        "2 Meses de Adecuación Incluidos"
       ],
+      tipoCta: "maylo-demo",
       zipUrl: "",
       zipNombre: "",
       previewUrl: "",
-      notaPie: "Muy pronto disponible para descarga directa en este mismo panel.",
+      notaPie:
+        "Instalación con 2 meses de adecuación incluidos (en 2 pagos) y opción de experiencia demo de 24 horas en tu operación. Sin cláusulas de permanencia.",
+      promptDemo24h:
+        "Hola Maylo, vengo desde tu presentación técnica en el Ecosistema IA y quiero solicitar el despliegue de la demo de 24 horas para probarlo en mi negocio.",
       promptMaylo:
-        "Hola Maylo, quiero saber qué próximas herramientas descargables vienen en el Ecosistema de Conectando IA."
+        "Hola Maylo, estoy viendo tu ficha técnica en el Ecosistema IA y quiero simular la arquitectura para mi negocio."
     },
     {
-      id: "repo-automatizacion-03",
+      id: "social-link",
       indice: "03",
-      nombre: "Módulo de Utilidades & Automatización",
-      categoria: "Repositorio complementario para comercios y equipos de trabajo",
-      disponible: false,
-      estadoTexto: "PRÓXIMAMENTE",
-      version: "REPOSITORIO #03 · EN INTEGRACIÓN",
+      nombre: "Social Link · Organización Familiar y Alertas",
+      categoria: "Control de tareas por perfiles, turnos quincenales y alarmas persistentes",
+      disponible: true,
+      estadoTexto: "DEMO DISPONIBLE",
+      version: "EDICIÓN DEMO LOCAL · ZIP 311 KB · 100% SIN CONEXIÓN",
       videoSrc: "",
       videoChromaVerde: false,
-      logoSrc: "assets/maylo.png",
-      etiquetaEscenario: "ESPACIO RESERVADO PARA VIDEO Y DESCARGA DEL REPO #03",
+      logoSrc: "assets/icon-social-link.png",
+      etiquetaEscenario: "SOCIAL LINK · DEMO LOCAL CON DATOS DE PRUEBA",
       descripcion:
-        "Espacio listo dentro de la arquitectura del ecosistema para anexar nuevos proyectos descargables con un solo clic, manteniendo toda tu suite organizada en un único portal.",
+        "Aplicativo de coordinación familiar y cuidado compartido organizado por perfiles, responsables y turnos rotativos cada 15 días, con alertas sonoras persistentes (24 horas antes y el mismo día a las 8:00 AM). Descarga o prueba en el navegador esta versión demo con datos ficticios operando 100% en local, sin conexión a CRM ni sincronización externa.",
       especificaciones: [
-        "Arquitectura Modular",
-        "Empaquetado Seguro",
-        "Soporte Conectando IA"
+        "Datos de Prueba Precargados",
+        "100% Local (Sin CRM ni Nube)",
+        "Alarmas 8:00 AM / -24h",
+        "Turnos cada 15 Días",
+        "Privacidad Total · Sin Compartir"
       ],
-      zipUrl: "",
-      zipNombre: "",
-      previewUrl: "",
-      notaPie: "Puedes solicitar una herramienta específica conversando con Maylo en vivo.",
+      zipUrl: "descargas/Social_Link_Demo.zip",
+      zipNombre: "Social_Link_Demo.zip",
+      previewUrl: "demos/social-link-demo/index.html",
+      notaPie:
+        "Descomprime el ZIP y abre 'Abrir_Social_Link_Demo.bat' o 'index.html'. Funciona exclusivamente en local; las opciones de sincronizar con CRM / Google Drive se muestran deshabilitadas en esta demo y se activan en la versión completa.",
       promptMaylo:
-        "Hola Maylo, me gustaría sugerir o consultar por una herramienta para mi operación diaria."
+        "Hola Maylo, probé la Demo local de Social Link en el Ecosistema y quiero conocer cómo adquirir la versión completa con sincronización en la nube y CRM en Google Drive."
     }
   ];
 
@@ -393,46 +402,73 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!rail || !mediaBox) return;
 
-  function renderRail(activoId) {
-    rail.innerHTML = APLICATIVOS_ECOSISTEMA.map(
-      (app) => `
-      <button type="button" class="eco-app-tab ${app.id === activoId ? "is-active" : ""}" data-app-id="${app.id}" role="tab" aria-selected="${app.id === activoId}">
-        <span class="eco-app-tab-idx">${app.indice}</span>
-        <span>
-          <span class="eco-app-tab-title">${app.nombre}</span>
-          <span class="eco-app-tab-cat">${app.categoria}</span>
-        </span>
-        <span class="eco-app-tab-badge ${app.disponible ? "" : "soon"}">${app.estadoTexto}</span>
-      </button>`
-    ).join("");
+  let appActivaId = null;
+  let videoMount = null;
 
-    rail.querySelectorAll(".eco-app-tab").forEach((btn) => {
-      btn.addEventListener("click", () => seleccionarApp(btn.dataset.appId));
-    });
-  }
+  // Renderizado único del riel izquierdo (cero reconstrucción de DOM al cambiar)
+  rail.innerHTML = APLICATIVOS_ECOSISTEMA.map(
+    (app) => `
+    <button type="button" class="eco-app-tab" data-app-id="${app.id}" role="tab" aria-selected="false">
+      <span class="eco-app-tab-idx">${app.indice}</span>
+      <span>
+        <span class="eco-app-tab-title">${app.nombre}</span>
+        <span class="eco-app-tab-cat">${app.categoria}</span>
+      </span>
+      <span class="eco-app-tab-badge ${app.disponible ? "" : "soon"}">${app.estadoTexto}</span>
+    </button>`
+  ).join("");
+
+  const railTabs = Array.from(rail.querySelectorAll(".eco-app-tab"));
+  railTabs.forEach((btn) => {
+    btn.addEventListener("click", () => seleccionarApp(btn.dataset.appId));
+    btn.addEventListener("mouseenter", () => seleccionarApp(btn.dataset.appId));
+  });
+
+  // Pre-montaje único de las vistas previas (cero descarga/decodificación repetida de imágenes)
+  mediaBox.innerHTML = APLICATIVOS_ECOSISTEMA.filter((a) => !a.videoSrc)
+    .map(
+      (app) => `
+      <div class="eco-app-holo-preview is-hidden" data-preview-id="${app.id}">
+        <div class="eco-app-holo-ring" aria-hidden="true"></div>
+        <img src="${app.logoSrc}" alt="${app.nombre}" class="eco-app-holo-logo" decoding="async" />
+        <span class="eco-app-video-slot-tag">${app.etiquetaEscenario}</span>
+      </div>`
+    )
+    .join("");
+
+  const preloadedPreviews = Array.from(mediaBox.querySelectorAll(".eco-app-holo-preview"));
 
   function seleccionarApp(id) {
     const app = APLICATIVOS_ECOSISTEMA.find((x) => x.id === id) || APLICATIVOS_ECOSISTEMA[0];
-    renderRail(app.id);
+    if (app.id === appActivaId) return;
+    appActivaId = app.id;
+
+    railTabs.forEach((btn) => {
+      const active = btn.dataset.appId === app.id;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+
+    if (videoMount) {
+      videoMount.remove();
+      videoMount = null;
+    }
 
     if (app.videoSrc) {
-      mediaBox.innerHTML = `
-        <video
-          class="eco-app-video ${app.videoChromaVerde ? "chroma-green" : ""}"
-          src="${app.videoSrc}"
-          autoplay
-          muted
-          loop
-          playsinline
-          controls
-        ></video>`;
+      preloadedPreviews.forEach((el) => el.classList.add("is-hidden"));
+      videoMount = document.createElement("video");
+      videoMount.className = `eco-app-video ${app.videoChromaVerde ? "chroma-green" : ""}`;
+      videoMount.src = app.videoSrc;
+      videoMount.autoplay = true;
+      videoMount.muted = true;
+      videoMount.loop = true;
+      videoMount.playsInline = true;
+      videoMount.controls = true;
+      mediaBox.appendChild(videoMount);
     } else {
-      mediaBox.innerHTML = `
-        <div class="eco-app-holo-preview">
-          <div class="eco-app-holo-ring" aria-hidden="true"></div>
-          <img src="${app.logoSrc}" alt="${app.nombre}" class="eco-app-holo-logo" />
-          <span class="eco-app-video-slot-tag">${app.etiquetaEscenario}</span>
-        </div>`;
+      preloadedPreviews.forEach((el) => {
+        el.classList.toggle("is-hidden", el.dataset.previewId !== app.id);
+      });
     }
 
     statusPill.textContent = app.estadoTexto;
@@ -444,7 +480,18 @@ document.addEventListener("DOMContentLoaded", () => {
       .map((s) => `<span class="eco-app-spec-chip">${s}</span>`)
       .join("");
 
-    if (app.disponible && app.zipUrl) {
+    if (app.tipoCta === "maylo-demo") {
+      ctaRow.innerHTML = `
+        <button type="button" class="eco-btn-download" id="btnAppDemo24h">
+          &#9889; Solicitar Demo de 24 Horas
+        </button>
+        <button type="button" class="eco-btn-ghost" id="btnAppMayloInfo">
+          Consultar arquitectura con Maylo &#8599;
+        </button>
+        <a href="index.html#agendar" class="eco-btn-ghost">
+          Agendar llamada consultiva
+        </a>`;
+    } else if (app.disponible && app.zipUrl) {
       ctaRow.innerHTML = `
         <a href="${app.zipUrl}" download="${app.zipNombre}" class="eco-btn-download">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -465,6 +512,15 @@ document.addEventListener("DOMContentLoaded", () => {
         <button type="button" class="eco-btn-solid" id="btnAppMayloInfo">
           Notificarme o consultar con Maylo &#8599;
         </button>`;
+    }
+
+    const btnDemo24h = document.getElementById("btnAppDemo24h");
+    if (btnDemo24h) {
+      btnDemo24h.addEventListener("click", () => {
+        if (typeof window.abrirMayloConPrompt === "function") {
+          window.abrirMayloConPrompt(app.promptDemo24h || app.promptMaylo);
+        }
+      });
     }
 
     const btnInfo = document.getElementById("btnAppMayloInfo");
@@ -505,24 +561,23 @@ document.addEventListener("DOMContentLoaded", () => {
   const T_AROS = 6.0;          // segundos: ya está sentada en loto -> nacen los aros
   const T_ESFERA_INICIO = 3.4; // segundos: aparece la primera esfera
   const T_ESFERA_PASO = 1.15;  // segundos entre esferas
-  const N = 560;               // resolución del canvas (cuadrado central del video)
+  const N = 420;               // resolución del canvas (balance óptimo nitidez / GPU)
+  const MIN_FRAME_MS = 33;     // ~30 FPS durante el video para no saturar el hilo principal
 
   video.loop = false; // jamás se repite: queda sentada hasta refrescar
 
   /* ---------- Esferas: una por herramienta ---------- */
   const NOMBRES_ESFERA = {
     "nemesis-crm": "Némesis CRM",
-    "repo-productividad-02": "Repo #02",
-    "repo-automatizacion-03": "Repo #03"
+    "maylo-ia": "Maylo IA",
+    "social-link": "Social Link"
   };
   const herramientas = (window.__ecoApps || []).map((a) => ({
     id: a.id,
     nombre: NOMBRES_ESFERA[a.id] || a.nombre,
     img: a.logoSrc,
-    disponible: !!a.disponible,
-    tipo: "app"
+    disponible: !!a.disponible
   }));
-  herramientas.push({ id: "maylo", nombre: "Maylo IA", img: "assets/maylo.png", disponible: true, tipo: "maylo" });
 
   const esferas = herramientas.map((h, i) => {
     const pos = document.createElement("div");
@@ -544,16 +599,39 @@ document.addEventListener("DOMContentLoaded", () => {
     const btn = ev.target.closest("[data-esfera]");
     if (!btn) return;
     const id = btn.dataset.esfera;
-    if (id === "maylo") {
-      if (typeof window.abrirMayloConPrompt === "function") {
-        window.abrirMayloConPrompt("Hola Maylo, vengo desde el Ecosistema y quiero conocer todas las herramientas.");
-      }
-      return;
-    }
     const seccion = document.getElementById("descargas-ecosistema");
     if (typeof window.__ecoSeleccionarApp === "function") window.__ecoSeleccionarApp(id);
     if (seccion) seccion.scrollIntoView({ behavior: "smooth", block: "start" });
   });
+
+  // Pausar la órbita únicamente cuando el cursor (o el foco) está encima de alguno de los íconos (.dante-sphere)
+  const heroStage = wrap.closest(".eco-hero-stage");
+  const pauseOrbit = () => orbit.classList.add("is-paused");
+  const resumeOrbit = () => orbit.classList.remove("is-paused");
+
+  orbit.querySelectorAll(".dante-sphere").forEach((sphereBtn) => {
+    sphereBtn.addEventListener("mouseenter", pauseOrbit);
+    sphereBtn.addEventListener("mouseleave", resumeOrbit);
+  });
+  orbit.addEventListener("focusin", (ev) => {
+    if (ev.target.closest("[data-esfera]")) pauseOrbit();
+  });
+  orbit.addEventListener("focusout", () => {
+    if (!orbit.contains(document.activeElement)) resumeOrbit();
+  });
+
+  // Pausar animaciones del hero cuando el usuario baja del todo a otras secciones
+  if (heroStage && "IntersectionObserver" in window) {
+    const stageObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          heroStage.classList.toggle("is-offscreen", !entry.isIntersecting);
+        });
+      },
+      { threshold: 0.02 }
+    );
+    stageObs.observe(heroStage);
+  }
 
   /* ---------- Etapas (aros, esferas, placa con nombre) ---------- */
   let finalActivo = false;
@@ -569,16 +647,35 @@ document.addEventListener("DOMContentLoaded", () => {
     if (fin || t >= T_AROS) wrap.classList.add("is-awake");
   }
 
-  /* ---------- Chroma key en canvas (quita el verde, conserva cian/azul/dorado) ---------- */
+  /* ---------- Chroma key en canvas + relevo estático dante-loto.png al finalizar ---------- */
   const ctx = canvas.getContext("2d", { willReadFrequently: true });
   canvas.width = N;
   canvas.height = N;
+  const figureEl = wrap.querySelector(".dante-figure");
+  const stillImg = new Image();
+  stillImg.className = "dante-still";
+  stillImg.alt = "";
+  stillImg.decoding = "async";
+  let stillLoaded = false;
+  stillImg.addEventListener("load", () => {
+    stillLoaded = true;
+    if (figureEl && !stillImg.parentNode) figureEl.appendChild(stillImg);
+    if (finalActivo) wrap.classList.add("dante-still-ready");
+  });
+  stillImg.src = "assets/dante-loto.png?v=1";
+
   let modoFallback = false;
+  let loopRunning = false;
+  let lastPaintTs = 0;
+  let vfcId = null;
+  let rafId = null;
 
   function activarFallback() {
     if (modoFallback) return;
     modoFallback = true;
+    detenerCiclo();
     wrap.classList.add("dante-fallback"); // muestra el <video> con filtro SVG (p. ej. si se abre como archivo suelto)
+    video.addEventListener("timeupdate", actualizarEtapas);
   }
 
   function pintar() {
@@ -616,24 +713,68 @@ document.addEventListener("DOMContentLoaded", () => {
     ctx.putImageData(img, 0, 0);
   }
 
-  function ciclo() {
-    pintar();
-    actualizarEtapas();
-    if (!video.paused && !video.ended) programar();
+  function detenerCiclo() {
+    loopRunning = false;
+    if (vfcId !== null && "cancelVideoFrameCallback" in video) {
+      video.cancelVideoFrameCallback(vfcId);
+    }
+    if (rafId !== null) {
+      cancelAnimationFrame(rafId);
+    }
+    vfcId = null;
+    rafId = null;
   }
+
+  function ciclo(ts) {
+    vfcId = null;
+    rafId = null;
+    if (finalActivo || video.ended || video.paused || modoFallback) {
+      loopRunning = false;
+      return;
+    }
+    const now = typeof ts === "number" ? ts : performance.now();
+    if (now - lastPaintTs >= MIN_FRAME_MS) {
+      lastPaintTs = now;
+      pintar();
+      actualizarEtapas();
+    }
+    programar();
+  }
+
   function programar() {
-    if ("requestVideoFrameCallback" in video) video.requestVideoFrameCallback(ciclo);
-    else requestAnimationFrame(ciclo);
+    if (finalActivo || video.ended || video.paused || modoFallback) {
+      loopRunning = false;
+      return;
+    }
+    loopRunning = true;
+    if ("requestVideoFrameCallback" in video) {
+      vfcId = video.requestVideoFrameCallback(ciclo);
+    } else {
+      rafId = requestAnimationFrame(ciclo);
+    }
+  }
+
+  function iniciarCicloSiNoCorre() {
+    if (!loopRunning && !finalActivo && !video.ended && !video.paused && !modoFallback) {
+      programar();
+    }
   }
 
   function mostrarFinal() {
     finalActivo = true;
-    pintar();
+    detenerCiclo();
+    if (!video.paused) video.pause();
+    if (stillLoaded) {
+      if (figureEl && !stillImg.parentNode) figureEl.appendChild(stillImg);
+      wrap.classList.add("dante-still-ready");
+    } else {
+      pintar();
+    }
     actualizarEtapas();
   }
 
   video.addEventListener("loadeddata", pintar);
-  video.addEventListener("play", programar);
+  video.addEventListener("play", iniciarCicloSiNoCorre);
   video.addEventListener("ended", mostrarFinal);
   video.addEventListener("seeked", () => { if (finalActivo) mostrarFinal(); });
 
@@ -660,7 +801,16 @@ document.addEventListener("DOMContentLoaded", () => {
     video.pause();
     saltarAlFinal();
   } else {
-    const p = video.play();
-    if (p && typeof p.catch === "function") p.catch(saltarAlFinal); // si el navegador bloquea el autoplay, muestra el estado final
+    if (video.ended) {
+      mostrarFinal();
+    } else if (!video.paused) {
+      pintar();
+      iniciarCicloSiNoCorre();
+    } else {
+      const p = video.play();
+      if (p && typeof p.then === "function") {
+        p.then(iniciarCicloSiNoCorre).catch(saltarAlFinal); // si el navegador bloquea el autoplay, muestra el estado final
+      }
+    }
   }
 });

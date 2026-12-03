@@ -1,16 +1,23 @@
 # Punto de Control — Ecosistema Conectando IA + Superagente Dante
-> **Fecha:** 29 de noviembre de 2026
-> **Respaldo local:** `checkpoints/checkpoint-9/`
-> **Estado:** **100% Terminado, Conectado y Publicado en Internet**
+> **Fecha:** 3 de diciembre de 2026
+> **Respaldo local actual:** `checkpoints/checkpoint-11/`
+> **Respaldo publicado anterior:** `checkpoints/checkpoint-9/`
+> **Estado:** **Publicado en GitHub Pages (`v=2.8`)**
 
 ---
 
 ## 1. Ecosistema IA + Superagente Dante (Publicado en GitHub Pages)
-- **URL en vivo:** `https://androitecni-cmd.github.io/conectando-ia/ecosistema.html`
+- **URL en vivo (Ecosistema):** `https://androitecni-cmd.github.io/conectando-ia/ecosistema.html` (`v=2.8`)
 - **Portada principal:** `https://androitecni-cmd.github.io/conectando-ia/`
-- **Dante (`assets/ia-suprema.mp4`):** recorte chroma key en `<canvas>` con protección de energía cian/turquesa en la etapa final + respaldo SVG para apertura local. Termina sentada en **flor de loto** sin repetirse (`video.loop = false`), enciende **aros de luz orbitales** en la base y despliega las **4 esferas interactivas** (Némesis CRM, Repo #02, Repo #03 y Maylo IA).
-- **Superagente unificado (`window.DANTE_SUPERAGENTE` + `dante-perfil.json`):** conectado con **Maylo** en `script.js` (sin alterar textos aprobados de la Landing Page) y registrado también en **Némesis 2**.
-- **Centro de descargas activo:** Demo de **Némesis 2** sincronizada en `descargas/Nemesis_2_Demo.zip` y vista rápida en `demos/nemesis-2-demo/index.html`.
+- **Optimización de fluidez con el video de Dante (`assets/ia-suprema.mp4`):**
+  - Se conserva el video oficial de **Dante** (`video.loop = false`) y al finalizar el movimiento se releva de forma transparente por la imagen pre-recortada `assets/dante-loto.png` (`420×420`), apagando el filtro SVG en vivo y dejando 0% de carga de video mientras giran los aros y esferas.
+  - En `ecosistema.js`: canvas optimizado (`420px`, ~30 FPS durante el video), detención total al terminar (`detenerCiclo()` + `video.pause()`), pausa de la órbita únicamente cuando el cursor está sobre un ícono (**Némesis CRM**, **Maylo IA** o **Social Link**), cambio instantáneo sin reconstruir HTML en descargas, y pausa automática de animaciones cuando el hero sale de pantalla (`IntersectionObserver`).
+  - En `ecosistema.css`: `pointer-events: none` en las etiquetas laterales `.eco-floating-spec` y `z-index: 6` en `.eco-dante-wrap` para que nada tape ni bloquee los clics sobre las esferas; aros de luz 2D acelerados por GPU; esferas `72×72` con etiquetas siempre visibles; e íconos optimizados `192×192` (`assets/icon-nemesis.png`, `assets/icon-maylo.png`, `assets/icon-social-link.png`).
+- **Módulos de Descargas & Órbita de Dante (`ecosistema.js` + `assets/dante-perfil.json`):**
+  - **Módulo 01 — Némesis 2 · CRM Comercial:** Demo `descargas/Nemesis_2_Demo.zip` y vista rápida `demos/nemesis-2-demo/index.html`.
+  - **Módulo 02 — Maylo IA · Empleado Digital 24/7:** Presentación técnica multimodal (3 modelos IA en cascada, voz/fotos, Google Drive, verificación bancaria real y 2 meses de adecuación) con botón directo **`Solicitar Demo de 24 Horas`** conectado a Maylo en vivo.
+  - **Módulo 03 — Social Link · Organización Familiar y Alertas:** Nueva edición **Demo 100% Local** con datos ficticios precargados en `demos/social-link-demo/index.html` y paquete `descargas/Social_Link_Demo.zip` (`311 KB`), sin comunicación externa ni nube, y con las opciones de CRM / Google Drive y exportación CSV **visibles pero deshabilitadas**.
+  - Las **3 esferas de Dante** en el hero enlazan ahora directamente con estos 3 módulos reales.
 
 ## 2. Némesis 2 (`v3.4`) + Acceso de Mateo Corregido (Publicado en Firebase)
 - **URL en vivo:** `https://mis-ventas-fd46c.web.app`

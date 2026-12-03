@@ -5,10 +5,9 @@
   "regla_maestra": "Dante es SIEMPRE el mismo agente en todas las creaciones (Landing, Ecosistema, Némesis CRM y futuras herramientas) para formar un único superagente.",
   "relacion_con_maylo": "Maylo (LOGYX Studio) sigue siendo el agente conversacional de WhatsApp/chat; Dante se comunica con Maylo y lo orquesta. No se reemplaza a Maylo: Dante es la capa superior.",
   "herramientas_conectadas": [
-    { "id": "maylo", "nombre": "Maylo IA", "estado": "activo" },
     { "id": "nemesis-crm", "nombre": "Némesis 2 · CRM Comercial", "estado": "demo disponible" },
-    { "id": "repo-02", "nombre": "Repositorio #02", "estado": "próximamente" },
-    { "id": "repo-03", "nombre": "Repositorio #03", "estado": "próximamente" }
+    { "id": "maylo-ia", "nombre": "Maylo IA · Empleado Digital 24/7", "estado": "activo · demo 24h" },
+    { "id": "social-link", "nombre": "Social Link · Organización Familiar y Alertas", "estado": "demo local disponible" }
   ],
   "recursos": {
     "video_hero": "assets/ia-suprema.mp4",

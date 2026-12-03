@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Social Link — Organización Familiar (Versión Demo Local)</title>
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css?v=demo1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- APLICACIÓN PRINCIPAL EN MODO DEMO 100% LOCAL (SIN NUBE NI CRM EXTERNO) -->
+  <div id="app-container" class="app-container">
+    <!-- BARRA SUPERIOR -->
+    <header class="topbar">
+      <div class="brand-area">
+        <img src="logo.jpg" alt="Social Link" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">SOCIAL LINK</span>
+          <span class="brand-subtitle">Familia Demo &bull; Prueba Local</span>
+        </div>
+      </div>
+
+      <!-- SELECTOR PRINCIPAL DE PERFIL -->
+      <nav class="profile-switcher" aria-label="Perfiles de prueba">
+        <button type="button" id="tab-mama" class="profile-tab active" onclick="switchProfile('mama')">
+          <span class="tab-icon">👩🏼‍⚕️</span>
+          <div class="tab-info">
+            <span class="tab-name">MAMÁ</span>
+            <span class="tab-count" id="count-mama">0 registros</span>
+          </div>
+        </button>
+        <button type="button" id="tab-carlos" class="profile-tab" onclick="switchProfile('carlos')">
+          <span class="tab-icon">🧑🏻‍🤝‍🧑🏼</span>
+          <div class="tab-info">
+            <span class="tab-name">CARLOS</span>
+            <span class="tab-count" id="count-carlos">0 registros</span>
+          </div>
+        </button>
+        <button type="button" id="tab-asignaciones" class="profile-tab" onclick="switchProfile('asignaciones')">
+          <span class="tab-icon">📋</span>
+          <div class="tab-info">
+            <span class="tab-name">POR MIEMBROS DE LA FAMILIA</span>
+            <span class="tab-count" id="count-asignaciones">Tablero general</span>
+          </div>
+        </button>
+        <button type="button" id="tab-crm" class="profile-tab" onclick="switchProfile('crm')">
+          <span class="tab-icon">📊</span>
+          <div class="tab-info">
+            <span class="tab-name">CRM DRIVE</span>
+            <span class="tab-count">🔒 Bloqueado en Demo</span>
+          </div>
+        </button>
+      </nav>
+
+      <!-- INDICADOR DE MODO DEMO LOCAL + REINICIO DE PRUEBAS + PERFIL DEMO -->
+      <div class="user-Actions">
+        <span class="demo-mode-pill" title="Los datos de prueba operan exclusivamente en tu navegador local, sin nube ni envíos externos">
+          🧪 MODO DEMO LOCAL
+        </span>
+        <button type="button" class="btn-secondary btn-sm" onclick="resetDemoData()" title="Restaurar los datos ficticios de prueba originales">
+          ↺ Restaurar Pruebas
+        </button>
+        <div class="current-user-badge">
+          <div class="user-avatar" id="active-user-avatar">S</div>
+          <div class="user-meta">
+            <span class="user-label">Demo Familiar</span>
+            <strong class="user-name" id="active-user-name">Sofía (Hermana)</strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTENIDO DINÁMICO -->
+    <main class="main-content">
+      <!-- VISTA PERFIL MAMÁ -->
+      <section id="view-mama" class="profile-view">
+        <div id="mama-hub-container" class="hidden">
+          <div class="view-banner mama-banner">
+            <div class="banner-text">
+              <h2>Perfil Mamá — Selección de Punto Individual (Demo)</h2>
+              <p>Selecciona el punto que deseas explorar y probar en su pantalla individual.</p>
+            </div>
+            <div class="banner-stats" id="stats-mama"></div>
+          </div>
+          <div class="modules-grid" id="grid-mama"></div>
+        </div>
+        <div id="mama-single-point-screen" class="single-point-screen"></div>
+      </section>
+
+      <!-- VISTA PERFIL CARLOS -->
+      <section id="view-carlos" class="profile-view hidden">
+        <div id="carlos-hub-container" class="hidden">
+          <div class="view-banner camilo-banner">
+            <div class="banner-text">
+              <h2>Perfil Carlos — Selección de Punto Individual (Demo)</h2>
+              <p>Selecciona el punto que deseas explorar y probar en su pantalla individual.</p>
+            </div>
+            <div class="banner-stats" id="stats-carlos"></div>
+          </div>
+          <div class="modules-grid" id="grid-carlos"></div>
+        </div>
+        <div id="carlos-single-point-screen" class="single-point-screen"></div>
+      </section>
+
+      <!-- VISTA TABLERO CONSOLIDADO E INDIVIDUAL POR MIEMBROS -->
+      <section id="view-asignaciones" class="profile-view hidden">
+        <div class="assign-filter-bar">
+          <span class="filter-title">Filtrar por responsable:</span>
+          <div class="member-filters" id="member-filter-chips"></div>
+        </div>
+
+        <div class="view-banner assign-banner">
+          <div class="banner-text">
+            <h2>Control Individual de Asignaciones por Miembros de la Familia</h2>
+            <p>Selecciona un integrante ficticio para ver sus responsabilidades desglosadas en cada necesidad de Mamá y Carlos, y usa el botón <strong>+</strong> para probar nuevas asignaciones locales.</p>
+          </div>
+          <div class="assign-top-actions">
+            <button type="button" class="btn-primary" onclick="openManualAssignModal()">+ Nueva Asignación Manual</button>
+          </div>
+        </div>
+
+        <div class="individual-selector-bar" id="individual-member-tabs"></div>
+        <div id="individual-member-panel" class="individual-member-panel"></div>
+        <div class="siblings-board hidden" id="siblings-board"></div>
+      </section>
+
+      <!-- VISTA CRM GOOGLE DRIVE (OPCIONES VISIBLES PERO DESHABILITADAS EN DEMO) -->
+      <section id="view-crm" class="profile-view hidden">
+        <div class="demo-crm-banner-lock">
+          <span>🔒</span>
+          <span>
+            <strong>Modo Demostración 100% Local:</strong> Puedes visualizar la estructura del tablero CRM con los registros de prueba guardados en este dispositivo, pero las opciones de <strong>sincronización con CRM de Google Drive</strong>, <strong>exportación CSV</strong> y <strong>compartición en la nube</strong> están deshabilitadas en esta demo y se activan únicamente en la versión completa.
+          </span>
+        </div>
+
+        <div class="view-banner crm-banner">
+          <div class="banner-text">
+            <h2>CRM Social Link — Respaldo y Control en Google Drive</h2>
+            <p>Vista de demostración en local. La conexión en vivo con Google Drive está deshabilitada en esta edición de prueba.</p>
+          </div>
+          <div class="crm-actions-box">
+            <button type="button" class="btn-primary btn-demo-disabled" disabled aria-disabled="true" title="Disponible solo en la versión completa">
+              🔒 Abrir Hoja en Google Drive
+            </button>
+            <button type="button" class="btn-secondary btn-demo-disabled" disabled aria-disabled="true" title="Deshabilitado en la versión Demo local">
+              🔒 Forzar Sincronización con Drive
+            </button>
+            <button type="button" class="btn-secondary btn-demo-disabled" disabled aria-disabled="true" title="Exportación deshabilitada en la versión Demo">
+              🔒 Exportar Hoja Completa (.CSV)
+            </button>
+          </div>
+        </div>
+
+        <div class="crm-tables-layout">
+          <div class="crm-card">
+            <div class="crm-card-header">
+              <h3>Tabla Maestra de Operaciones Locales (Mamá &amp; Carlos — Datos de Prueba)</h3>
+              <span id="crm-total-records" class="badge-count">0 registros locales</span>
+            </div>
+            <div class="table-responsive">
+              <table class="crm-table">
+                <thead>
+                  <tr>
+                    <th>Perfil</th>
+                    <th>Módulo</th>
+                    <th>Tarea / Concepto</th>
+                    <th>Asignado a</th>
+                    <th>Fecha</th>
+                    <th>Detalle / Monto</th>
+                    <th>Estado</th>
+                    <th>Notas</th>
+                    <th>Actualizado</th>
+                  </tr>
+                </thead>
+                <tbody id="crm-master-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="crm-card">
+            <div class="crm-card-header">
+              <h3>Bitácora Local de Pruebas</h3>
+            </div>
+            <div class="table-responsive">
+              <table class="crm-table">
+                <thead>
+                  <tr>
+                    <th>Fecha y Hora</th>
+                    <th>Usuario</th>
+                    <th>Perfil</th>
+                    <th>Módulo</th>
+                    <th>Acción</th>
+                  </tr>
+                </thead>
+                <tbody id="crm-history-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BARRA INFERIOR PERMANENTE CON BOTONES DE CRM/DRIVE VISIBLES PERO DESHABILITADOS -->
+    <footer class="bottom-actions-bar">
+      <div class="bottom-actions-inner">
+        <span id="bottom-sync-status" class="bottom-sync-status">
+          🧪 Modo Demo Local &bull; Sin comunicación con CRM de Drive ni nube
+        </span>
+        <div class="bottom-actions-buttons">
+          <button type="button" class="btn-alarm-test btn-sm" onclick="triggerTestAlarm()" title="Probar cómo suena la alarma persistente y el botón Aceptar">
+            🔔 Probar Alarma (8:00 AM / -24h)
+          </button>
+          <button type="button" class="btn-secondary btn-sm btn-demo-disabled" disabled aria-disabled="true" title="Deshabilitado en la versión Demo">
+            🔒 Descargar CSV CRM
+          </button>
+          <button type="button" class="btn-secondary btn-sm btn-demo-disabled" disabled aria-disabled="true" title="Deshabilitado en la versión Demo">
+            🔒 Abrir Google Drive
+          </button>
+          <button type="button" class="btn-primary btn-sm btn-demo-disabled" disabled aria-disabled="true" title="La sincronización con Drive está deshabilitada en esta Demo">
+            🔒 Sincronizar Drive Ahora
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL PARA AGREGAR / EDITAR REGISTRO EN MODO LOCAL (+) -->
+  <div id="item-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Agregar Nuevo Registro (Demo Local)</h3>
+        <button type="button" class="btn-close" onclick="closeItemModal()">✕</button>
+      </div>
+      <form id="item-form" class="modal-form">
+        <input type="hidden" id="item-profile" />
+        <input type="hidden" id="item-module" />
+        <input type="hidden" id="item-id" />
+
+        <div class="form-row hidden" id="group-manual-target">
+          <div class="form-group">
+            <label for="manual-select-profile">Perfil (Mamá o Carlos) *</label>
+            <select id="manual-select-profile" onchange="updateManualModuleOptions()">
+              <option value="mama">👩🏼‍⚕️ Mamá</option>
+              <option value="carlos">🧑🏻‍🤝‍🧑🏼 Carlos</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="manual-select-module">Necesidad / Punto *</label>
+            <select id="manual-select-module" onchange="onManualModuleChange()"></select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="item-titulo">Título o Descripción de la Tarea *</label>
+          <input type="text" id="item-titulo" required placeholder="Ej: Reclamar medicamentos mes de prueba..." />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="item-asignado">Asignar a (Integrante) *</label>
+            <select id="item-asignado" required></select>
+          </div>
+          <div class="form-group">
+            <label for="item-estado">Estado *</label>
+            <select id="item-estado" required>
+              <option value="Pendiente">⏳ Pendiente</option>
+              <option value="Programada">📅 Programada</option>
+              <option value="En proceso">🔄 En proceso</option>
+              <option value="Completado">✅ Completado</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="item-fecha">Fecha *</label>
+            <input type="date" id="item-fecha" required />
+          </div>
+          <div class="form-group" id="group-extra1">
+            <label for="item-extra1" id="label-extra1">Monto / Hora / Entidad</label>
+            <input type="text" id="item-extra1" placeholder="Ej: $ 250.000 o 09:30 AM" />
+          </div>
+        </div>
+
+        <div class="form-group hidden" id="group-quincenal">
+          <label class="checkbox-label">
+            <input type="checkbox" id="item-auto-quincena" />
+            <span>Programar automáticamente la siguiente visita en 15 días al guardar</span>
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label for="item-notas">Notas / Observaciones</label>
+          <textarea id="item-notas" rows="3" placeholder="Detalles de prueba guardados únicamente en este navegador..."></textarea>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" onclick="closeItemModal()">Cancelar</button>
+          <button type="submit" class="btn-primary">💾 Guardar en Demo Local</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- PANTALLA DE ALARMA PERSISTENTE (24H ANTES Y DÍA DE LA ASIGNACIÓN A LAS 8:00 AM) -->
+  <div id="alarm-modal" class="alarm-overlay hidden" role="alertdialog" aria-modal="true" aria-labelledby="alarm-title">
+    <div class="alarm-card">
+      <div class="alarm-pulse-icon">🔔</div>
+      <div class="alarm-badge" id="alarm-type-badge">MODO PRUEBA &bull; ALERTA 8:00 AM</div>
+      <h2 id="alarm-title" class="alarm-heading">¡Recordatorio de Asignación Familiar!</h2>
+      <p class="alarm-subtitle">Esta notificación de prueba seguirá sonando hasta que presiones <strong>ACEPTAR</strong>.</p>
+
+      <div id="alarm-items-list" class="alarm-items-list"></div>
+
+      <button type="button" class="btn-accept-alarm" onclick="acknowledgeActiveAlarms()">
+        ✅ ACEPTAR Y DESACTIVAR ALARMA
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js?v=demo1"></script>
+</body>
+</html>
