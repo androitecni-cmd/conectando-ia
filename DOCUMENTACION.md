@@ -257,3 +257,19 @@ Todos los colores principales están centralizados en `:root` al inicio de `styl
 - **3. Renovación integral de textos y conocimiento del agente (`ecosistema.html`, `ecosistema.js`, `index.html`, `script.js?v=3.2`, `assets/dante-perfil.json`):**
   - Sin alterar el Hero ni la Sección 2 de **Maylo** ni sus videos, se renovaron los textos del Ecosistema y secciones redundantes de la portada para reflejar la identidad completa de **Conectando IA**: empresa de desarrollo de programas e integraciones con IA aplicados al mercadeo, empresas y soluciones cotidianas del día a día (como **Social Link** para familia y medicamentos), manteniendo a **Maylo IA** como producto estrella bajo **Dante**.
   - Actualizado `construirPromptMaestro()` y el respaldo offline en `script.js` + `assets/dante-perfil.json` (y sus espejos en `d:\IA\mailo\`) para que el agente comunique e impulse también desarrollos con IA a medida.
+
+---
+
+## 13. Módulo 05 «Urban · Administración de Conjuntos» + Publicación en Vivo (17 dic 2026 · Publicado en GitHub Pages)
+
+- **Estado de publicación:** **Publicado en GitHub Pages** (`conectando-ia`, commit `13b1625` para el ecosistema completo y repositorio independiente `androitecni-cmd/urban-demo` en rama `gh-pages` para la aplicación Urban).
+- **URLs en vivo verificadas:**
+  - **Portada Conectando IA:** `https://androitecni-cmd.github.io/conectando-ia/`
+  - **Ecosistema IA (5 esferas en órbita con Dante):** `https://androitecni-cmd.github.io/conectando-ia/ecosistema.html`
+  - **Acceso directo preseleccionando Urban:** `https://androitecni-cmd.github.io/conectando-ia/ecosistema.html?app=urban#descargas-ecosistema`
+  - **Demo en vivo Urban (web y celular):** `https://androitecni-cmd.github.io/urban-demo/`
+- **Proyecto fuente independiente de Urban:** `d:\IA\crm-urban\` (React 18 + TypeScript + Vite + Tailwind CSS + configuración Firebase Multi-Tenant + soporte instalable en celular).
+- **Integración en el Ecosistema de Dante (`d:\IA\Landing page`):**
+  1. Ícono oficial generado en `assets/icon-urban.png` (`192×192` desde el logo oficial de Drive) y paquete descargable copiado a `descargas/Urban_Demo_Web.zip` (`676 KB` / `692.568` bytes).
+  2. Agregado como **Módulo 05 (`urban`)** en `ecosistema.js?v=2.11` con textos cotidianos accesibles, 5.ª esfera `"Urban"` en la órbita de **Dante**, soporte de apertura inicial mediante parámetro `?app=<id>`, botón principal **`Abrir Demo en Vivo ↗`** hacia `https://androitecni-cmd.github.io/urban-demo/`, descarga `.zip` y flujo **`Versión completa ↗`** enlazado a **Maylo**.
+  3. Actualizados `ecosistema.html`, `index.html` (tarjeta destacada **Urban · Conjuntos Residenciales** en `#ecosistema-preview`), `styles.css?v=3.4` (`.eco-bridge-mod-featured`), `assets/dante-perfil.json` y `ESTADO_ECOSISTEMA_DANTE.md` reflejando **Dante + 5 Aplicativos**.
