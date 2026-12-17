@@ -5,55 +5,57 @@
 // 3. Disparo directo hacia Maylo en vivo + CRM Landing Page (Némesis)
 // =========================================================
 
+const MAYLO_DEMO_URL = "https://maylo.logyxco.com/demo/";
+
 document.addEventListener("DOMContentLoaded", () => {
   // 1. DATOS DE LAS 4 FASES DEL NÚCLEO GUIADO POR SCROLL
   const FASES_NUCLEO = [
     {
-      badge: "FASE 01 // CAPTACIÓN OMNICANAL",
+      badge: "FASE 01 // MERCADEO & MAYLO IA 24/7",
       rotOuter: 0,
       rotInner: 0,
       color: "#00e5ff",
       activeNode: "nodeFase1",
       logs: [
-        { ts: "00.12s", msg: "Prospecto captado en activación comercial / Meta CAPI", status: "INGRESO" },
-        { ts: "00.38s", msg: "Enrutamiento directo al mismo WhatsApp Business oficial", status: "SIN FUGA" },
-        { ts: "00.84s", msg: "Sesión única creada y trazada hacia CRM Landing Page", status: "ACTIVO" }
+        { ts: "00.12s", msg: "Prospección omnicanal + pauta optimizada con Meta CAPI", status: "ACTIVO" },
+        { ts: "00.41s", msg: "Maylo IA (LOGYX Studio) atiende voz, fotos y Drive en WhatsApp", status: "24/7 OK" },
+        { ts: "00.92s", msg: "Verificación bancaria real y agenda automática sin cruces", status: "BLINDADO" }
       ]
     },
     {
-      badge: "FASE 02 // CASCADA MULTIMODAL IA",
+      badge: "FASE 02 // GESTIÓN COMERCIAL · NÉMESIS 2 CRM",
       rotOuter: 90,
       rotInner: -75,
       color: "#38bdf8",
       activeNode: "nodeFase2",
       logs: [
-        { ts: "00.41s", msg: "Transcripción de nota de voz + lectura contextual sin menús", status: "VOZ OK" },
-        { ts: "00.92s", msg: "Consulta de disponibilidad y fotos reales en Google Drive", status: "STOCK OK" },
-        { ts: "01.18s", msg: "Respuesta natural generada con failover multicapa (3 modelos)", status: "99.9% UP" }
+        { ts: "00.28s", msg: "Clasificación automática de prospectos por estado y nicho", status: "EMBUDO" },
+        { ts: "00.64s", msg: "Historial de conversaciones e interacción comercial en vivo", status: "TRAZADO" },
+        { ts: "01.05s", msg: "Acceso multiusuario con marcación ágil y respaldo en nube", status: "LISTO" }
       ]
     },
     {
-      badge: "FASE 03 // BLINDAJE BANCARIO & AGENDA",
+      badge: "FASE 03 // VIDA COTIDIANA · SOCIAL LINK",
       rotOuter: 180,
       rotInner: -150,
       color: "#10b981",
       activeNode: "nodeFase3",
       logs: [
-        { ts: "00.55s", msg: "Análisis visual de comprobante de transferencia recibido", status: "ESCANEADO" },
-        { ts: "01.05s", msg: "Contraste contra notificación real del banco del comercio", status: "VERIFICADO" },
-        { ts: "01.34s", msg: "Cita / despacho confirmado en calendario sin cruces", status: "CERRADO" }
+        { ts: "00.35s", msg: "Perfiles familiares y responsables con turnos cada 15 días", status: "ORGANIZADO" },
+        { ts: "00.78s", msg: "Control diario de medicamentos, tomas y recordatorios clave", status: "CUIDADO" },
+        { ts: "08:00AM", msg: "Alarmas sonoras persistentes (-24h y día exacto) en uso diario", status: "EN VIVO" }
       ]
     },
     {
-      badge: "FASE 04 // TELEMETRÍA & CRM NÉMESIS",
+      badge: "FASE 04 // VISUAL CUT & DESARROLLO A MEDIDA",
       rotOuter: 270,
       rotInner: -225,
       color: "#a855f7",
       activeNode: "nodeFase4",
       logs: [
-        { ts: "00.29s", msg: "Sincronización de usuario + historial completo en Google Drive", status: "GUARDADO" },
-        { ts: "00.64s", msg: "Segmentación ejecutiva disponible en pestaña Landing Page (Némesis)", status: "EN VIVO" },
-        { ts: "MENSUAL", msg: "Informe estratégico escrito + blindaje legal personalizado", status: "INCLUIDO" }
+        { ts: "00.30s", msg: "Visual Cut: timeline multicapa, cursor rojo y formatos YouTube/TikTok", status: "CREANDO" },
+        { ts: "00.74s", msg: "Diseño de integraciones IA para automatizar cualquier situación", status: "A MEDIDA" },
+        { ts: "NÚCLEO", msg: "Dante coordina ventas, CRM, contenido y soluciones cotidianas", status: "UNIFICADO" }
       ]
     }
   ];
@@ -125,64 +127,56 @@ document.addEventListener("DOMContentLoaded", () => {
   // 2. MATRIZ INTERACTIVA DE SECTORES + CALCULADORA DE CAPACIDAD
   const SECTORES = {
     retail: {
-      eyebrow: "ARQUITECTURA 01 // COMERCIO & STOCK FÍSICO",
+      eyebrow: "ESCENARIO 01 // COMERCIO, TIENDAS & STOCK FÍSICO",
       titulo: "Tiendas, Repuestos, Moda y Tecnología",
       flujo:
-        "Maylo recibe audios o fotos de referencia del cliente, busca tallas/modelos disponibles en tu catálogo de Google Drive, entrega cotización inmediata, valida el pago real en tu banco antes de despachar y coordina el domicilio 24/7.",
+        "Maylo IA atiende audios o fotos en WhatsApp, consulta stock en Google Drive, valida transferencias reales antes de despachar y registra cada cliente y seguimiento dentro de Némesis 2 CRM.",
       modulos: [
+        "Maylo IA 24/7",
         "Catálogo Google Drive",
-        "Verificación Bancaria Antifraude",
-        "Medición Meta CAPI",
-        "Fuerza Comercial Conectando IA"
+        "Verificación Bancaria",
+        "Némesis 2 CRM"
       ],
-      convSugeridas: 25,
-      promptSimulacion:
-        "Vengo desde la página del Ecosistema IA. Tengo un comercio con inventario físico y quiero simular cómo Maylo cotiza, revisa stock y valida pagos reales."
+      convSugeridas: 25
     },
     servicios: {
-      eyebrow: "ARQUITECTURA 02 // CLÍNICAS, SERVICIOS & AGENDA",
+      eyebrow: "ESCENARIO 02 // CLÍNICAS, SERVICIOS & AGENDA 24/7",
       titulo: "Consultorios, Estética, Talleres y Asesorías",
       flujo:
-        "Califica la necesidad del paciente o cliente en lenguaje natural, presenta horarios reales disponibles en botones conectados a tu calendario, agenda sin cruces de horario y envía recordatorios automáticos para reducir inasistencias.",
+        "Califica la necesidad del paciente o cliente en lenguaje natural, muestra horarios libres en botones conectados a Google Calendar, confirma citas sin cruces y organiza el seguimiento diario.",
       modulos: [
-        "Agendamiento Google Calendar",
+        "Agendamiento Calendar",
+        "Maylo IA Multimodal",
         "Verificación de Anticipos",
-        "Medición Meta CAPI",
-        "Blindaje Legal de Datos"
+        "Blindaje Legal Incluido"
       ],
-      convSugeridas: 18,
-      promptSimulacion:
-        "Vengo desde la página del Ecosistema IA. Manejo un negocio de servicios con citas y quiero ver cómo Maylo califica clientes y agenda horarios automáticamente."
+      convSugeridas: 18
     },
     distribucion: {
-      eyebrow: "ARQUITECTURA 03 // DISTRIBUCIÓN B2B & MARCAS ALIADAS",
-      titulo: "Fabricantes, Importadores y Productos de Terceros",
+      eyebrow: "ESCENARIO 03 // DISTRIBUCIÓN, MARCAS & CONTENIDO",
+      titulo: "Fabricantes, Importadores y Promoción de Productos",
       flujo:
-        "Unimos los dos motores de Conectando IA: prospección presencial en frío, eventos y apertura de canales en calle respaldados por Maylo atendiendo pedidos mayoristas, listas de precios y seguimiento en nuestro CRM ejecutivo.",
+        "Combinamos fuerza comercial presencial en calle y eventos con automatización IA 24/7 para pedidos mayoristas, seguimiento en Némesis CRM y creación ágil de anuncios con Visual Cut.",
       modulos: [
-        "Prospección en Frío + Eventos",
-        "Catálogo Mayorista Drive",
-        "Verificación Bancaria",
-        "Trazabilidad CRM en Vivo"
+        "Fuerza Comercial en Calle",
+        "Visual Cut (Video IA)",
+        "Maylo IA + Meta CAPI",
+        "Némesis 2 CRM"
       ],
-      convSugeridas: 40,
-      promptSimulacion:
-        "Vengo desde la página del Ecosistema IA. Quiero distribuir mi producto o marca combinando la fuerza comercial de Conectando IA con Maylo 24/7."
+      convSugeridas: 40
     },
     multisede: {
-      eyebrow: "ARQUITECTURA 04 // ALTO TRÁFICO & MULTI-SEDE",
-      titulo: "Operaciones de Alto Volumen y Múltiples Canales",
+      eyebrow: "ESCENARIO 04 // DÍA A DÍA, FAMILIAS & SOFTWARE A MEDIDA",
+      titulo: "Soluciones Cotidianas y Sistemas Personalizados",
       flujo:
-        "Atiende decenas de chats simultáneos noches, domingos y festivos sobre tu mismo número de WhatsApp Business, sumando asistentes especializados por sede o área (ventas, soporte o cartera) con informes mensuales de conversión.",
+        "Llevamos la IA más allá de las ventas: integramos aplicativos cotidianos como Social Link (turnos familiares, cuidado y medicamentos) y desarrollamos software a medida para automatizar cualquier rutina.",
       modulos: [
-        "Asistentes Multi-Sede",
-        "Failover de 3 Modelos IA",
-        "Meta CAPI + Informe Mensual",
-        "Control Humano en Tiempo Real"
+        "Social Link (Familia & Salud)",
+        "Desarrollo IA a Medida",
+        "Alertas & Flujos Diarios",
+        "Orquestación Dante"
       ],
-      convSugeridas: 85,
-      promptSimulacion:
-        "Vengo desde la página del Ecosistema IA. Recibo alto volumen diario de mensajes y quiero dimensionar una arquitectura multi-sede con Maylo."
+      convSugeridas: 15
     }
   };
 
@@ -196,7 +190,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const convLabel = document.getElementById("ecoConvValue");
   const respMesEl = document.getElementById("ecoRespMes");
   const planIdealEl = document.getElementById("ecoPlanIdeal");
-  const btnSimularSector = document.getElementById("btnSimularSector");
 
   function calcularPlanOficial(convDiarias) {
     const respuestasMes = convDiarias * 6 * 30;
@@ -254,17 +247,6 @@ document.addEventListener("DOMContentLoaded", () => {
   if (convSlider) {
     convSlider.addEventListener("input", actualizarCalculadora);
     actualizarCalculadora();
-  }
-
-  if (btnSimularSector) {
-    btnSimularSector.addEventListener("click", () => {
-      const s = SECTORES[sectorActivo];
-      const conv = convSlider ? convSlider.value : 25;
-      const prompt = `${s.promptSimulacion} Recibo aproximadamente ${conv} conversaciones al día.`;
-      if (typeof window.abrirMayloConPrompt === "function") {
-        window.abrirMayloConPrompt(prompt);
-      }
-    });
   }
 
   document.querySelectorAll("[data-open-maylo-eco]").forEach((btn) => {
@@ -325,7 +307,9 @@ document.addEventListener("DOMContentLoaded", () => {
       notaPie:
         "Descomprime el archivo ZIP y abre 'Abrir_Nemesis_Demo.bat' o 'index.html'. Las integraciones en vivo se activan en la versión completa.",
       promptMaylo:
-        "Hola Maylo, acabo de ver la Demo de Némesis 2 CRM en el Ecosistema y quiero conocer cómo adquirir o implementar la versión completa para mi negocio."
+        "Hola Maylo, acabo de ver la Demo de Némesis 2 CRM en el Ecosistema y quiero conocer cómo adquirir o implementar la versión completa para mi negocio.",
+      respuestaDirectaMaylo:
+        "¡Excelente! Puedes conseguir la versión completa de <strong>Némesis 2 CRM</strong>. Déjanos tus datos (tu nombre, negocio y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para poder cotizarte mejor."
     },
     {
       id: "maylo-ia",
@@ -386,7 +370,71 @@ document.addEventListener("DOMContentLoaded", () => {
       notaPie:
         "Descomprime el ZIP y abre 'Abrir_Social_Link_Demo.bat' o 'index.html'. Funciona exclusivamente en local; las opciones de sincronizar con CRM / Google Drive se muestran deshabilitadas en esta demo y se activan en la versión completa.",
       promptMaylo:
-        "Hola Maylo, probé la Demo local de Social Link en el Ecosistema y quiero conocer cómo adquirir la versión completa con sincronización en la nube y CRM en Google Drive."
+        "Hola Maylo, probé la Demo local de Social Link en el Ecosistema y quiero conocer cómo adquirir la versión completa con sincronización en la nube y CRM en Google Drive.",
+      respuestaDirectaMaylo:
+        "¡Excelente! Puedes conseguir la versión completa de <strong>Social Link</strong> con sincronización en la nube y CRM. Déjanos tus datos (tu nombre y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para poder cotizarte mejor."
+    },
+    {
+      id: "visual-cut",
+      indice: "04",
+      nombre: "Visual Cut · Editor de Video Inteligente",
+      categoria: "Edición multicapa, transiciones en cursor rojo y formatos YouTube / TikTok",
+      disponible: true,
+      estadoTexto: "DEMO DISPONIBLE",
+      version: "EDICIÓN DEMO LOCAL · ZIP 234 KB · WINDOWS / WEB",
+      videoSrc: "",
+      videoChromaVerde: false,
+      logoSrc: "assets/icon-visual-cut.png",
+      etiquetaEscenario: "VISUAL CUT · EDITOR DEMO CON GUARDADO Y DRIVE BLOQUEADOS",
+      descripcion:
+        "Editor de video de alta precisión para montar clips en timeline multicapa, aplicar transiciones guiadas por cursor rojo y ajustar formatos YouTube (16:9 Full HD) y TikTok (9:16 Vertical). Prueba la demo interactiva 100% local importando tus archivos; las funciones de guardar proyecto, exportar video/SRT y abrir archivos desde Google Drive están reservadas para la versión completa.",
+      especificaciones: [
+        "Transiciones en Cursor Rojo",
+        "Formatos YouTube y TikTok",
+        "Timeline Multicapa en Vivo",
+        "Demo Sin Guardar ni Drive"
+      ],
+      zipUrl: "descargas/Visual_Cut_Demo.zip",
+      zipNombre: "Visual_Cut_Demo.zip",
+      previewUrl: "demos/visual-cut-demo/index.html",
+      notaPie:
+        "Descomprime el ZIP y abre 'Abrir_Visual_Cut_Demo.bat' o 'index.html'. Las funciones de guardar, exportar y abrir archivos desde Google Drive están bloqueadas en la demo y se activan en la versión completa.",
+      promptMaylo:
+        "Hola Maylo, probé la Demo de Visual Cut en el Ecosistema y quiero adquirir la versión completa.",
+      respuestaDirectaMaylo:
+        "¡Excelente! Puedes conseguir la versión completa de <strong>Visual Cut</strong> con guardado de proyectos, exportación de video y conexión con Google Drive. Déjanos tus datos (tu nombre, negocio y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para poder cotizarte mejor."
+    },
+    {
+      id: "urban",
+      indice: "05",
+      nombre: "Urban · Administración de Conjuntos",
+      categoria: "Control de torres, residentes, comunicados y solicitudes desde web y celular",
+      disponible: true,
+      estadoTexto: "DEMO EN VIVO",
+      version: "VERSIÓN WEB Y CELULAR · DESCARGA ZIP 676 KB",
+      videoSrc: "",
+      videoChromaVerde: false,
+      logoSrc: "assets/icon-urban.png",
+      etiquetaEscenario: "URBAN · RESIDENT MANAGER SOFTWARE — DEMO EN LÍNEA",
+      descripcion:
+        "Aplicación diseñada para administrar conjuntos residenciales, edificios y copropiedades de forma fácil y ordenada. Visualiza el mapa de tus torres y apartamentos por colores, consulta la ficha de cada vivienda con vehículos y mascotas, envía comunicados con confirmación de lectura y atiende peticiones (PQRS). Ábrela directo en línea o instálala en el celular de los residentes.",
+      especificaciones: [
+        "Mapa Visual por Torres y Pisos",
+        "Ficha Completa de cada Apto",
+        "Comunicados y PQRS en Vivo",
+        "Web y App para el Celular",
+        "4 Perfiles (Admin, Portería y Vecinos)"
+      ],
+      tipoCta: "web-demo",
+      zipUrl: "descargas/Urban_Demo_Web.zip",
+      zipNombre: "Urban_Demo_Web.zip",
+      previewUrl: "https://androitecni-cmd.github.io/urban-demo/",
+      notaPie:
+        "Ábrela al instante desde tu navegador o celular (elige cualquiera de los 4 perfiles sin contraseña), o descarga el ZIP para probarla en tu computador.",
+      promptMaylo:
+        "Hola Maylo, probé la demo de Urban en el Ecosistema y quiero conocer cómo implementar la versión completa para administrar mi conjunto residencial.",
+      respuestaDirectaMaylo:
+        "¡Excelente! Puedes tener la versión completa de <strong>Urban — Resident Manager Software</strong> personalizada para tu conjunto o edificio. Déjanos tus datos (tu nombre, nombre del conjunto y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para cotizarte mejor."
     }
   ];
 
@@ -482,15 +530,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (app.tipoCta === "maylo-demo") {
       ctaRow.innerHTML = `
-        <button type="button" class="eco-btn-download" id="btnAppDemo24h">
-          &#9889; Solicitar Demo de 24 Horas
-        </button>
-        <button type="button" class="eco-btn-ghost" id="btnAppMayloInfo">
+        <a href="${MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppDemo24h">
+          &#9889; Solicitar Demo de 24 Horas &#8599;
+        </a>
+        <a href="${MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppMayloArch">
           Consultar arquitectura con Maylo &#8599;
-        </button>
+        </a>
         <a href="index.html#agendar" class="eco-btn-ghost">
           Agendar llamada consultiva
         </a>`;
+    } else if (app.tipoCta === "web-demo") {
+      ctaRow.innerHTML = `
+        <a href="${app.previewUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppOpenLiveDemo">
+          &#128640; Abrir Demo en Vivo &#8599;
+        </a>
+        <a href="${app.zipUrl}" download="${app.zipNombre}" class="eco-btn-ghost">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Descargar Demo (.zip)
+        </a>
+        <button type="button" class="eco-btn-ghost" id="btnAppMayloInfo">
+          Versión completa &#8599;
+        </button>`;
     } else if (app.disponible && app.zipUrl) {
       ctaRow.innerHTML = `
         <a href="${app.zipUrl}" download="${app.zipNombre}" class="eco-btn-download">
@@ -514,20 +574,11 @@ document.addEventListener("DOMContentLoaded", () => {
         </button>`;
     }
 
-    const btnDemo24h = document.getElementById("btnAppDemo24h");
-    if (btnDemo24h) {
-      btnDemo24h.addEventListener("click", () => {
-        if (typeof window.abrirMayloConPrompt === "function") {
-          window.abrirMayloConPrompt(app.promptDemo24h || app.promptMaylo);
-        }
-      });
-    }
-
     const btnInfo = document.getElementById("btnAppMayloInfo");
     if (btnInfo) {
       btnInfo.addEventListener("click", () => {
         if (typeof window.abrirMayloConPrompt === "function") {
-          window.abrirMayloConPrompt(app.promptMaylo);
+          window.abrirMayloConPrompt(app.promptMaylo, app.respuestaDirectaMaylo);
         }
       });
     }
@@ -539,7 +590,9 @@ document.addEventListener("DOMContentLoaded", () => {
   window.__ecoApps = APLICATIVOS_ECOSISTEMA;
   window.__ecoSeleccionarApp = seleccionarApp;
 
-  seleccionarApp(APLICATIVOS_ECOSISTEMA[0].id);
+  const appParam = new URLSearchParams(window.location.search).get("app");
+  const initialApp = APLICATIVOS_ECOSISTEMA.find((a) => a.id === appParam) || APLICATIVOS_ECOSISTEMA[0];
+  seleccionarApp(initialApp.id);
 });
 
 
@@ -570,7 +623,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const NOMBRES_ESFERA = {
     "nemesis-crm": "Némesis CRM",
     "maylo-ia": "Maylo IA",
-    "social-link": "Social Link"
+    "social-link": "Social Link",
+    "visual-cut": "Visual Cut",
+    "urban": "Urban"
   };
   const herramientas = (window.__ecoApps || []).map((a) => ({
     id: a.id,

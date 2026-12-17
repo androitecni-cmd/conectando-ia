@@ -142,7 +142,24 @@ img, video {
 }
 
 .section {
+  position: relative;
   padding: 5.2rem 0;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(88%, 1080px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 210, 255, 0.28) 30%, rgba(168, 85, 247, 0.26) 70%, transparent);
+  pointer-events: none;
+}
+
+.maylo-spotlight::before {
+  display: none;
 }
 
 .section-header {
@@ -220,15 +237,15 @@ img, video {
   color: var(--text-primary);
 }
 
-/* Botón y píldora de acceso al Ecosistema IA */
+/* Botón y píldoras de acceso en cabecera */
 .nav-links a.nav-eco-pill {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.45rem;
-  padding: 0.6rem 1.25rem;
+  gap: 0.4rem;
+  padding: 0.56rem 1.08rem;
   border-radius: 999px;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   line-height: 1.2;
   white-space: nowrap;
   font-weight: 700;
@@ -244,6 +261,31 @@ img, video {
   transform: translateY(-1px);
   border-color: #00d2ff;
   box-shadow: 0 0 24px rgba(0, 210, 255, 0.38);
+}
+
+.nav-links a.nav-partners-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.56rem 1.12rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #f3e8ff !important;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.16), rgba(30, 123, 255, 0.18));
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-links a.nav-partners-pill:hover {
+  transform: translateY(-1px);
+  border-color: #c084fc;
+  box-shadow: 0 0 24px rgba(168, 85, 247, 0.38);
 }
 
 .btn-eco {
@@ -281,6 +323,13 @@ img, video {
   background: rgba(3, 9, 27, 0.84);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(0, 210, 255, 0.12);
+  transition: background 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.navbar.scrolled {
+  background: rgba(3, 9, 27, 0.94);
+  border-bottom-color: rgba(0, 210, 255, 0.24);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
 }
 
 .nav-inner {
@@ -327,7 +376,11 @@ img, video {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.4rem;
+  gap: 0.95rem;
+}
+
+.nav-links .btn {
+  white-space: nowrap;
 }
 
 .nav-links a:not(.btn) {
@@ -850,17 +903,18 @@ img, video {
   gap: 0.85rem;
 }
 
-/* 5 Pilares */
+/* 5 Pilares (Grilla editorial simétrica de 6 columnas) */
 .pillars-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
-  gap: 1.2rem;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.25rem;
 }
 
 .pillar-card {
-  padding: 1.65rem 1.4rem;
+  grid-column: span 2;
+  padding: 1.65rem 1.45rem;
   border-radius: var(--radius-md);
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
 }
 
 .pillar-card:hover {
@@ -869,6 +923,10 @@ img, video {
 }
 
 .pillar-highlight {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   background: linear-gradient(155deg, rgba(30, 123, 255, 0.22), rgba(168, 85, 247, 0.16));
   border-color: rgba(0, 210, 255, 0.38);
 }
@@ -1037,9 +1095,10 @@ img, video {
   overflow: hidden;
   box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 30px rgba(0, 210, 255, 0.2);
   opacity: 0;
-  transform: translateY(14px) scale(0.96);
+  transform-origin: bottom right;
+  transform: translateY(16px) scale(0.92);
   pointer-events: none;
-  transition: opacity 0.22s ease, transform 0.22s ease;
+  transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1), transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .maylo-panel.open {
@@ -1356,17 +1415,34 @@ img, video {
   color: var(--cyan);
 }
 
-/* Animaciones */
+/* Animaciones de aparición por sección (100% GPU) */
 .reveal {
   opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(24px);
+  transition: opacity 0.68s cubic-bezier(0.16, 1, 0.3, 1), transform 0.68s cubic-bezier(0.16, 1, 0.3, 1);
   transition-delay: var(--reveal-delay, 0ms);
 }
 
-.reveal.visible {
+@media (min-width: 769px) {
+  .reveal-left {
+    transform: translateX(-34px);
+  }
+
+  .reveal-right {
+    transform: translateX(34px);
+  }
+}
+
+.reveal-scale {
+  transform: translateY(18px) scale(0.96);
+}
+
+.reveal.visible,
+.reveal-left.visible,
+.reveal-right.visible,
+.reveal-scale.visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 /* =========================================================
@@ -1388,12 +1464,13 @@ img, video {
   pointer-events: none;
 }
 
-.nav-links a:not(.btn):not(.nav-eco-pill) {
+.nav-links a:not(.btn):not(.nav-eco-pill):not(.nav-partners-pill) {
   position: relative;
   padding: 0.25rem 0;
+  white-space: nowrap;
 }
 
-.nav-links a:not(.btn):not(.nav-eco-pill)::after {
+.nav-links a:not(.btn):not(.nav-eco-pill):not(.nav-partners-pill)::after {
   content: "";
   position: absolute;
   left: 0;
@@ -1408,12 +1485,12 @@ img, video {
   box-shadow: 0 0 10px var(--cyan);
 }
 
-.nav-links a:not(.btn):not(.nav-eco-pill):hover::after,
-.nav-links a.active:not(.btn):not(.nav-eco-pill)::after {
+.nav-links a:not(.btn):not(.nav-eco-pill):not(.nav-partners-pill):hover::after,
+.nav-links a.active:not(.btn):not(.nav-eco-pill):not(.nav-partners-pill)::after {
   transform: scaleX(1);
 }
 
-.nav-links a.active:not(.btn):not(.nav-eco-pill) {
+.nav-links a.active:not(.btn):not(.nav-eco-pill):not(.nav-partners-pill) {
   color: var(--text-primary);
   text-shadow: 0 0 12px rgba(0, 210, 255, 0.45);
 }
@@ -1795,5 +1872,388 @@ img, video {
 
   .footer-right {
     align-items: flex-start;
+  }
+}
+
+/* =========================================================
+   AJUSTE 3.2 — COHERENCIA EDITORIAL, TRANSICIONES Y VISTA PREVIA DEL ECOSISTEMA
+   ========================================================= */
+
+/* 1. Armonización tipográfica técnica compartida con el Ecosistema */
+.section-eyebrow,
+.spotlight-tag,
+.compare-badge,
+.media-tag,
+.cap-icon,
+.pillar-num,
+.eco-bridge-tag {
+  font-family: "JetBrains Mono", "Space Grotesk", monospace;
+}
+
+/* 2. Activación inteligente y pausa fuera de pantalla de Maylo (Sección 2) */
+.maylo-figure-stage .maylo-holo-base,
+.maylo-figure-stage .maylo-aura {
+  opacity: 0.45;
+  transition: opacity 0.75s ease;
+}
+
+.maylo-figure-stage.stage-awake .maylo-holo-base,
+.maylo-figure-stage.stage-awake .maylo-aura {
+  opacity: 1;
+}
+
+.maylo-figure-stage.stage-offscreen .maylo-aura,
+.maylo-figure-stage.stage-offscreen .maylo-holo-ring,
+.maylo-figure-stage.stage-offscreen .maylo-holo-core,
+.maylo-figure-stage.stage-offscreen .maylo-particles span {
+  animation-play-state: paused !important;
+}
+
+/* 3. Pulso visual al navegar hacia el formulario consultivo */
+.contact-wrapper.focus-pulse {
+  animation: agendarFocusPulse 1.35s ease;
+}
+
+@keyframes agendarFocusPulse {
+  0% {
+    border-color: var(--border-strong);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.4), 0 0 32px rgba(0, 210, 255, 0.1);
+  }
+  35% {
+    border-color: #7df9ff;
+    box-shadow:
+      0 22px 54px rgba(0, 210, 255, 0.28),
+      0 0 46px rgba(168, 85, 247, 0.34),
+      inset 0 0 24px rgba(0, 210, 255, 0.16);
+  }
+  100% {
+    border-color: var(--border-strong);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.4), 0 0 32px rgba(0, 210, 255, 0.1);
+  }
+}
+
+/* 4. Franja puente de Vista Previa del Ecosistema con Dante */
+.eco-bridge-card {
+  display: grid;
+  grid-template-columns: 0.42fr 0.58fr;
+  align-items: center;
+  gap: 2.2rem;
+  padding: 2.2rem;
+  border-color: rgba(0, 229, 255, 0.36);
+  background: linear-gradient(145deg, rgba(6, 16, 36, 0.92), rgba(10, 24, 58, 0.86));
+}
+
+.eco-bridge-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 0;
+}
+
+.eco-bridge-ring {
+  position: absolute;
+  width: 248px;
+  height: 248px;
+  border-radius: 50%;
+  border: 1px dashed rgba(0, 229, 255, 0.38);
+  box-shadow:
+    inset 0 0 26px rgba(0, 229, 255, 0.12),
+    0 0 28px rgba(168, 85, 247, 0.14);
+  pointer-events: none;
+}
+
+.eco-bridge-dante {
+  position: relative;
+  z-index: 1;
+  width: min(230px, 64vw);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+.eco-bridge-tag {
+  position: relative;
+  z-index: 2;
+  margin-top: 0.4rem;
+  padding: 0.34rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(2, 8, 22, 0.92);
+  border: 1px solid rgba(0, 229, 255, 0.45);
+  color: #7df9ff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.eco-bridge-content h2 {
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  margin-bottom: 0.8rem;
+}
+
+.eco-bridge-desc {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  max-width: 580px;
+}
+
+.eco-bridge-modules {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+  margin: 1.35rem 0 1.5rem;
+}
+
+.eco-bridge-mod {
+  display: flex;
+  align-items: center;
+  gap: 0.72rem;
+  padding: 0.78rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: rgba(3, 9, 27, 0.68);
+  border: 1px solid rgba(0, 210, 255, 0.22);
+  transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+.eco-bridge-mod:hover,
+.eco-bridge-mod:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+  background: rgba(8, 22, 54, 0.88);
+  outline: none;
+}
+
+.eco-bridge-mod-featured {
+  grid-column: span 2;
+  border-color: rgba(0, 229, 255, 0.42);
+}
+
+.eco-bridge-mod img {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.eco-bridge-mod strong {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.eco-bridge-mod span {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  line-height: 1.3;
+}
+
+/* 5. Cortina de transición suave entre Portada y Ecosistema */
+.page-transition-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(0, 229, 255, 0.16), rgba(3, 9, 27, 0.96) 68%);
+  transition: opacity 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-transition-veil.active {
+  opacity: 1;
+}
+
+.page-transition-line {
+  width: min(260px, 60vw);
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--cyan), var(--violet), transparent);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.65);
+  transform: scaleX(0.35);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.page-transition-veil.active .page-transition-line {
+  transform: scaleX(1);
+}
+
+/* 6. Sección Socios Comerciales */
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.partner-card {
+  padding: 1.75rem 1.55rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.partner-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.partner-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--cyan);
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.22), rgba(168, 85, 247, 0.16));
+  border: 1px solid rgba(0, 210, 255, 0.42);
+}
+
+.partner-mark-dim {
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px dashed rgba(0, 210, 255, 0.32);
+}
+
+.partner-badge {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--cyan);
+}
+
+.partner-card h3 {
+  font-size: 1.2rem;
+}
+
+.partner-sub {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #c084fc;
+}
+
+.partner-card p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.partner-slot {
+  border-style: dashed;
+  border-color: rgba(0, 210, 255, 0.28);
+  background: linear-gradient(155deg, rgba(10, 24, 58, 0.58), rgba(6, 14, 34, 0.62));
+}
+
+.partner-cta {
+  border-color: rgba(168, 85, 247, 0.45);
+  background: linear-gradient(155deg, rgba(30, 123, 255, 0.18), rgba(168, 85, 247, 0.16));
+}
+
+.partner-cta-action {
+  margin-top: auto;
+  padding-top: 0.45rem;
+}
+
+/* Responsive Ajuste 3.2 */
+@media (max-width: 1340px) and (min-width: 769px) {
+  .nav-links {
+    gap: 0.72rem;
+  }
+
+  .nav-links a:not(.btn):not(.nav-eco-pill):not(.nav-partners-pill) {
+    font-size: 0.86rem;
+  }
+
+  .nav-links a.nav-eco-pill,
+  .nav-links a.nav-partners-pill {
+    padding: 0.48rem 0.92rem;
+    font-size: 0.84rem;
+  }
+
+  .nav-links .btn-sm {
+    padding: 0.52rem 0.95rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-card {
+    grid-column: span 1;
+  }
+
+  .pillar-card.pillar-highlight {
+    grid-column: span 2;
+  }
+
+  .eco-bridge-card {
+    grid-template-columns: 1fr;
+    padding: 1.65rem;
+    gap: 1.6rem;
+  }
+
+  .eco-bridge-modules {
+    grid-template-columns: 1fr;
+  }
+
+  .eco-bridge-mod-featured {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-card,
+  .pillar-card.pillar-highlight {
+    grid-column: span 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .btn-primary::after,
+  .badge-dot::after,
+  .live-dot::after,
+  .maylo-fab-dot::after,
+  .maylo-aura,
+  .maylo-holo-ring,
+  .maylo-holo-core,
+  .maylo-particles span,
+  .contact-wrapper.focus-pulse {
+    animation: none !important;
   }
 }

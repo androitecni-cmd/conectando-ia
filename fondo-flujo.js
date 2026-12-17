@@ -204,7 +204,25 @@
     ctx.setLineDash([]);
   }
 
-  function frame() {
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const controlledVideos = Array.from(document.querySelectorAll("video[controls]"));
+  let videoPlaying = false;
+
+  function refreshVideoState() {
+    videoPlaying = controlledVideos.some((v) => !v.paused && !v.ended);
+  }
+
+  controlledVideos.forEach((v) => {
+    v.addEventListener("play", refreshVideoState);
+    v.addEventListener("pause", refreshVideoState);
+    v.addEventListener("ended", refreshVideoState);
+  });
+  refreshVideoState();
+
+  let lastFrameTime = 0;
+  let rafId = 0;
+
+  function drawStep() {
     // Rango actualmente visible (con margen superior e inferior para que nunca parpadee al bajar rápido)
     const scrollY = window.scrollY;
     const vh = window.innerHeight;
@@ -222,9 +240,29 @@
       drawPacket(p, minY, maxY);
     }
     drawNodes(minY, maxY);
-
-    requestAnimationFrame(frame);
   }
+
+  function frame(now) {
+    if (document.hidden) {
+      rafId = 0;
+      return;
+    }
+
+    // Priorizar decodificación fluida de videos principales (~20 FPS en fondo mientras haya un video activo)
+    if (!videoPlaying || now - lastFrameTime >= 50) {
+      lastFrameTime = now;
+      drawStep();
+    }
+
+    rafId = requestAnimationFrame(frame);
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && !reduceMotion && !rafId) {
+      lastFrameTime = 0;
+      rafId = requestAnimationFrame(frame);
+    }
+  });
 
   let resizeTimer = null;
   window.addEventListener("resize", () => {
@@ -234,5 +272,9 @@
   window.addEventListener("load", measure);
 
   measure();
-  frame();
+  if (reduceMotion) {
+    drawStep();
+  } else {
+    rafId = requestAnimationFrame(frame);
+  }
 })();

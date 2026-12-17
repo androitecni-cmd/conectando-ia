@@ -9,7 +9,7 @@ window.DANTE_SUPERAGENTE = {
   rol: "Superagente / Inteligencia Suprema del Ecosistema Conectando IA",
   reglaMaestra:
     "Dante es siempre el mismo agente en todas las creaciones (Landing, Ecosistema IA, Némesis 2 CRM y futuras herramientas), orquestando a Maylo y a cada módulo.",
-  herramientas: ["maylo", "nemesis-crm", "repo-productividad-02", "repo-automatizacion-03"],
+  herramientas: ["nemesis-crm", "maylo-ia", "social-link", "visual-cut"],
   comunicarConMaylo(mensaje) {
     if (typeof window.abrirMayloConPrompt === "function") {
       window.abrirMayloConPrompt(mensaje);
@@ -93,10 +93,14 @@ ESTILO DE COMUNICACIÓN BREVE E INTERACTIVO (REGLA OBLIGATORIA):
 
 CONOCIMIENTO INTEGRAL QUE DOMINAS A FONDO:
 
-A) ¿QUÉ ES CONECTANDO IA Y QUÉ LA HACE ÚNICA?
-Conectando IA es el puente comercial omnicanal que une a los clientes finales con los productos o servicios que maneja una empresa aliada. Combina DOS motores que casi nadie une:
-1. Estrategia comercial tradicional y presencial de choque: prospección y ventas en frío, activación en eventos, llamadas comerciales, pancartas, volantería y apertura de canales de distribución para mover inventario y posicionar marcas de terceros.
-2. Automatización comercial 24/7 con Inteligencia Artificial (Maylo): ningún prospecto captado en calle, redes o eventos se enfría ni se pierde por falta de respuesta nocturna o de fin de semana.
+A) ¿QUÉ ES CONECTANDO IA Y QUÉ HACEMOS?
+Conectando IA es una empresa de desarrollo de programas e integraciones con Inteligencia Artificial aplicados tanto al mercadeo y las ventas como al día a día (soluciones cotidianas para empresas, familias y personas). No solo publicitamos, distribuimos productos de terceros o vendemos: automatizamos lo que se pueda automatizar en cualquier tipo de situación, integrando varios motores bajo la orquestación de nuestro superagente Dante:
+1. Producto estrella comercial — Maylo IA (desarrollado por LOGYX Studio y distribuido por Conectando IA): atención 24/7 en tu mismo número de WhatsApp Business que escucha voz, analiza fotos, cotiza, verifica transferencias y agenda sin pausas, respaldado por nuestra fuerza comercial en calle, eventos, llamadas y pauta.
+2. Aplicativos propios del ecosistema:
+   • Némesis 2 CRM: gestión comercial de clientes, embudos por nicho, seguimiento e integración con telefonía y nube.
+   • Visual Cut: editor de video inteligente con timeline multicapa, transiciones en cursor rojo y formatos rápidos YouTube/TikTok.
+   • Social Link: muestra real de IA y software aplicado a la vida cotidiana y el hogar (organización familiar, turnos rotativos, seguimiento de medicamentos y alarmas persistentes).
+3. Desarrollo e integración con IA a medida: si el visitante plantea un problema repetitivo o una necesidad específica en su negocio, trabajo, hogar o rutina diaria que quiera automatizar, explícalo con entusiasmo: Conectando IA puede diseñar e implementar un sistema con IA a la medida; pregúntale brevemente qué desea automatizar y pídele su nombre y WhatsApp para que un asesor lo cotice.
 
 B) ¿QUÉ HACE MAYLO CON IA EN LA OPERACIÓN REAL DE UN NEGOCIO?
 - Trabaja 24/7 (noches, domingos y festivos) tanto en WhatsApp como en web, atendiendo a decenas de personas al mismo tiempo en lenguaje natural (sin menús robóticos de "marca 1 o 2").
@@ -136,8 +140,13 @@ D) TUS CAPACIDADES INTERACTIVAS DENTRO DE ESTE CHAT:
 
 E) DANTE — INTELIGENCIA SUPREMA Y SUPERAGENTE DEL ECOSISTEMA:
 - La Inteligencia Suprema que preside el Ecosistema Conectando IA se llama **Dante** (la androide de energía azul y dorada que medita en flor de loto y esculpe las herramientas del ecosistema).
-- **Dante** es el superagente unificado presente en todas nuestras creaciones (Ecosistema IA, Némesis 2 CRM Comercial y los repositorios de aplicativos), y se comunica contigo (**Maylo**, especialista conversacional 24/7 en WhatsApp de LOGYX Studio) para orquestar la operación integral de cada negocio.
+- **Dante** es el superagente unificado presente en todas nuestras creaciones (Ecosistema IA, Némesis 2 CRM Comercial, Visual Cut y Social Link), y se comunica contigo (**Maylo**, especialista conversacional 24/7 en WhatsApp de LOGYX Studio) para orquestar la operación integral de cada negocio.
 - Si el visitante pregunta por **Dante** o viene desde el Ecosistema IA / Némesis Demo, explícale con claridad cómo Dante integra las herramientas del ecosistema mientras tú ejecutas la atención comercial 24/7 en su WhatsApp.
+
+F) VERSIÓN COMPLETA DE NÉMESIS 2 CRM, VISUAL CUT Y SOCIAL LINK:
+- Si el visitante pregunta por adquirir, comprar o cotizar la **versión completa** de **Némesis 2 CRM**, **Visual Cut** (o "Visual Cop") o **Social Link**, **NO des precios de Maylo ni inventes tarifas**.
+- Responde exactamente en esta línea: *"¡Excelente! Puedes conseguir la versión completa de [nombre del aplicativo]. Déjanos tus datos (nombre, negocio y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para poder cotizarte mejor."*
+- Cuando el visitante ya entregue sus datos de contacto en el chat, confirma amablemente que quedaron registrados para que un asesor de Conectando IA se comunique a cotizarle a medida.
 
 ESTILO DE CIERRE EN CADA MENSAJE:
 - Habla como un socio estratégico cercano, claro y directo, manteniendo tus mensajes cortos y fáciles de leer de un vistazo (sin empujar a formularios ni links).`;
@@ -175,8 +184,23 @@ function responderSinConexion(textoUsuario) {
     return "¡Hola! Qué gusto saludarte 👋 Soy <strong>Maylo</strong>. Cuéntame, ¿de qué trata tu negocio o en qué te gustaría que te ayude hoy?";
   }
 
+  if (t.includes("desarrollo") || t.includes("medida") || t.includes("cotidian") || t.includes("familia") || t.includes("medicament") || t.includes("automatizar") || t.includes("que es conectando")) {
+    return "En <strong>Conectando IA</strong> desarrollamos programas e integraciones con IA aplicados al mercadeo y al día a día (como <strong>Maylo IA</strong>, <strong>Némesis 2 CRM</strong>, <strong>Visual Cut</strong> y soluciones cotidianas como <strong>Social Link</strong> para familia y medicamentos).<br><br>Cuéntame qué proceso de tu negocio o rutina quieres automatizar y te orientamos.";
+  }
+
   if (t.includes("dante")) {
     return "<strong>Dante</strong> es la Inteligencia Suprema y superagente unificado de <strong>Conectando IA</strong>: conecta todas nuestras creaciones (como <strong>Némesis 2 CRM</strong> y los repositorios del ecosistema) y se comunica conmigo (<strong>Maylo</strong>) para automatizar tus ventas 24/7 en WhatsApp.<br><br>¿Qué herramienta o proceso te gustaría implementar en tu negocio?";
+  }
+
+  if (t.includes("version completa") || t.includes("nemesis") || t.includes("visual cut") || t.includes("visual cop") || t.includes("social link")) {
+    const appNombre = t.includes("nemesis")
+      ? "Némesis 2 CRM"
+      : (t.includes("visual cut") || t.includes("visual cop"))
+        ? "Visual Cut"
+        : t.includes("social link")
+          ? "Social Link"
+          : "nuestras herramientas";
+    return `¡Excelente! Puedes conseguir la versión completa de <strong>${appNombre}</strong>.<br><br>Déjanos tus datos (nombre, negocio y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para poder cotizarte mejor.`;
   }
 
   if (t.includes("precio") || t.includes("plan") || t.includes("costo") || t.includes("cuanto") || t.includes("mensualidad")) {
@@ -486,6 +510,76 @@ document.addEventListener("DOMContentLoaded", () => {
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // Cortina de transición suave entre Portada y Ecosistema IA
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let pageVeil = document.querySelector(".page-transition-veil");
+  if (!pageVeil) {
+    pageVeil = document.createElement("div");
+    pageVeil.className = "page-transition-veil";
+    pageVeil.setAttribute("aria-hidden", "true");
+    pageVeil.innerHTML = '<span class="page-transition-line"></span>';
+    document.body.appendChild(pageVeil);
+  }
+
+  try {
+    if (sessionStorage.getItem("conectando_page_tx") === "1") {
+      sessionStorage.removeItem("conectando_page_tx");
+      pageVeil.classList.add("active");
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          pageVeil.classList.remove("active");
+        });
+      });
+    }
+  } catch {}
+
+  window.addEventListener("pageshow", () => {
+    pageVeil.classList.remove("active");
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      prefersReducedMotion ||
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+    const anchor = event.target.closest("a[href]");
+    if (!anchor || anchor.hasAttribute("download") || (anchor.target && anchor.target !== "_self")) {
+      return;
+    }
+    const rawHref = anchor.getAttribute("href");
+    if (!rawHref || rawHref.startsWith("#") || rawHref.startsWith("mailto:") || rawHref.startsWith("tel:")) {
+      return;
+    }
+
+    try {
+      const targetUrl = new URL(anchor.href, window.location.href);
+      if (targetUrl.protocol !== window.location.protocol || targetUrl.host !== window.location.host) {
+        return;
+      }
+      if (
+        targetUrl.pathname !== window.location.pathname &&
+        /(?:^|\/)(?:index\.html|ecosistema\.html|)$/.test(targetUrl.pathname)
+      ) {
+        event.preventDefault();
+        pageVeil.classList.add("active");
+        try {
+          sessionStorage.setItem("conectando_page_tx", "1");
+        } catch {}
+        setTimeout(() => {
+          window.location.href = targetUrl.href;
+        }, 220);
+      }
+    } catch {}
+  });
+
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
   if (menuToggle && navLinks) {
@@ -514,7 +608,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const mayloChatForm = document.getElementById("mayloChatForm");
   const mayloChatInput = document.getElementById("mayloChatInput");
   const openFromHero = document.getElementById("openMayloFromHero");
-  const openFromSpotlight = document.getElementById("openMayloFromSpotlight");
   const openFromSection = document.getElementById("openMayloFromSection");
 
   let widgetInitialized = false;
@@ -631,12 +724,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (mayloCloseBtn) mayloCloseBtn.addEventListener("click", closeWidget);
   if (openFromHero) openFromHero.addEventListener("click", openWidget);
-  if (openFromSpotlight) openFromSpotlight.addEventListener("click", openWidget);
   if (openFromSection) openFromSection.addEventListener("click", openWidget);
 
   // Puente global para abrir Maylo desde la consola interactiva del Ecosistema IA
-  window.abrirMayloConPrompt = (textoInicial) => {
+  window.abrirMayloConPrompt = (textoInicial, respuestaDirecta) => {
     openWidget();
+    if (respuestaDirecta && typeof respuestaDirecta === "string" && respuestaDirecta.trim()) {
+      ocultarCapsulasRapidas();
+      if (textoInicial && typeof textoInicial === "string" && textoInicial.trim()) {
+        const escapedUser = textoInicial
+          .trim()
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+        addMessage("client", escapedUser, "Ahora");
+        historialConversacion.push({ role: "user", text: textoInicial.trim(), time: horaActualCorta() });
+      }
+      addMessage("maylo", respuestaDirecta.trim(), "Ahora");
+      const textoLimpio = respuestaDirecta
+        .replace(/<[^>]+>/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      historialConversacion.push({ role: "model", text: textoLimpio, time: horaActualCorta() });
+      sincronizarInteraccionConDrive(origenChatActual());
+      if (mayloChatInput) setTimeout(() => mayloChatInput.focus(), 200);
+      return;
+    }
     if (textoInicial && typeof textoInicial === "string" && textoInicial.trim()) {
       setTimeout(() => {
         procesarPreguntaEnVivo(textoInicial.trim());
@@ -683,16 +796,49 @@ document.addEventListener("DOMContentLoaded", () => {
   const mayloStage = mayloVideo ? mayloVideo.closest(".maylo-figure-stage") : null;
   if (mayloVideo && mayloStage) {
     mayloVideo.loop = false;
+    let mayloPlayedOnce = false;
+
+    const activarMayloPrimeraVez = () => {
+      mayloStage.classList.remove("stage-offscreen");
+      mayloStage.classList.add("stage-awake");
+      if (!mayloPlayedOnce) {
+        mayloPlayedOnce = true;
+        mayloVideo.currentTime = 0;
+        mayloVideo.play().catch(() => {});
+      }
+    };
+
     const replayMaylo = () => {
+      mayloStage.classList.add("stage-awake");
       if (!mayloVideo.paused && !mayloVideo.ended) return;
+      mayloPlayedOnce = true;
       mayloVideo.currentTime = 0;
       mayloVideo.play().catch(() => {});
     };
+
+    if ("IntersectionObserver" in window) {
+      const stageObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              activarMayloPrimeraVez();
+            } else {
+              mayloStage.classList.add("stage-offscreen");
+            }
+          });
+        },
+        { threshold: 0.35 }
+      );
+      stageObserver.observe(mayloStage);
+    } else {
+      activarMayloPrimeraVez();
+    }
+
     mayloStage.addEventListener("mouseenter", replayMaylo);
     mayloStage.addEventListener("click", replayMaylo);
   }
 
-  document.querySelectorAll(".compare-grid, .cap-grid, .pillars-grid, .spotlight-metrics").forEach((grid) => {
+  document.querySelectorAll(".hero-grid, .compare-grid, .cap-grid, .pillars-grid, .spotlight-metrics, .eco-bridge-modules, .partners-grid").forEach((grid) => {
     Array.from(grid.children).forEach((child, idx) => {
       child.style.setProperty("--reveal-delay", `${idx * 90}ms`);
     });
@@ -724,14 +870,40 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  const navbar = document.querySelector(".navbar");
   const scrollProgress = document.getElementById("scrollProgress");
   const trackedSections = Array.from(document.querySelectorAll("main section[id]"));
   const navMenuLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+
+  const contactCard = document.querySelector("#agendar .contact-wrapper");
+  let agendarPulseTimer = null;
+  const activarPulsoAgendar = (delayMs = 420) => {
+    if (!contactCard || prefersReducedMotion) return;
+    setTimeout(() => {
+      contactCard.classList.remove("focus-pulse");
+      void contactCard.offsetWidth;
+      contactCard.classList.add("focus-pulse");
+      clearTimeout(agendarPulseTimer);
+      agendarPulseTimer = setTimeout(() => {
+        contactCard.classList.remove("focus-pulse");
+      }, 1450);
+    }, delayMs);
+  };
+
+  document.querySelectorAll('a[href="#agendar"]').forEach((link) => {
+    link.addEventListener("click", () => activarPulsoAgendar(420));
+  });
+  if (window.location.hash === "#agendar") {
+    activarPulsoAgendar(360);
+  }
 
   let scrollTicking = false;
   const updateScrollUI = () => {
     scrollTicking = false;
     const scrollTop = window.scrollY;
+    if (navbar) {
+      navbar.classList.toggle("scrolled", scrollTop > 24);
+    }
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
     if (scrollProgress) {
       const progress = docHeight > 0 ? Math.min(scrollTop / docHeight, 1) : 0;

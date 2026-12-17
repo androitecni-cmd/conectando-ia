@@ -9,10 +9,10 @@
   <!-- Tipografías -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
 
   <!-- Estilos -->
-  <link rel="stylesheet" href="styles.css?v=3.0" />
+  <link rel="stylesheet" href="styles.css?v=3.4" />
 </head>
 <body>
   <!-- Fondo ambiental Conectando IA -->
@@ -37,8 +37,8 @@
       <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
         <a href="#problema">Cómo Vendemos</a>
         <a href="#capacidades">Maylo IA</a>
-        <a href="#exhibicion">Demostración</a>
         <a href="#pilares">Misión y Pilares</a>
+        <a href="#socios-comerciales" class="nav-partners-pill">Socios comerciales</a>
         <a href="ecosistema.html" class="nav-eco-pill">Ecosistema IA <span aria-hidden="true">&#8599;</span></a>
         <a href="#agendar" class="btn btn-primary btn-sm">Distribuye con nosotros</a>
       </nav>
@@ -65,7 +65,7 @@
 
           <h1>
             Conectando IA:
-            <span class="gradient-text">el puente perfecto que une a tu cliente al producto o servicio que manejas,</span>
+            <span class="gradient-text">el puente perfecto que une a tu cliente al producto o servicio que manejas.</span>
           </h1>
 
           <p class="hero-desc">
@@ -86,7 +86,7 @@
         </div>
 
         <!-- Video oficial de Conectando IA con tu logo como portada -->
-        <div class="hero-visual reveal">
+        <div class="hero-visual reveal reveal-scale">
           <div class="media-card glass-card">
             <div class="media-topbar">
               <span class="live-pill">
@@ -134,9 +134,9 @@
             <a href="#agendar" class="btn btn-primary btn-lg">
               Agendar Llamada Consultiva
             </a>
-            <button type="button" class="btn btn-outline btn-lg" id="openMayloFromSpotlight">
+            <a href="https://maylo.logyxco.com/demo/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg" id="openMayloFromSpotlight">
               Probar a Maylo en vivo
-            </button>
+            </a>
           </div>
         </div>
 
@@ -162,10 +162,9 @@
             <video
               class="maylo-hero-video"
               src="assets/maylo-animado.mp4?v=2"
-              autoplay
               muted
               playsinline
-              preload="auto"
+              preload="metadata"
               id="mayloHeroVideo"
               aria-label="Maylo, asistente virtual 24/7 de Conectando IA"
             ></video>
@@ -174,7 +173,7 @@
       </div>
 
       <div class="container">
-        <div class="maylo-spotlight-card maylo-spotlight-wide glass-card reveal">
+        <div class="maylo-spotlight-card maylo-spotlight-wide glass-card reveal reveal-scale">
           <div class="spotlight-header">
             <div class="wa-avatar wa-avatar-img">
               <img src="assets/maylo.png" alt="Maylo IA" />
@@ -220,7 +219,7 @@
         </div>
 
         <div class="compare-grid">
-          <article class="compare-card compare-old glass-card reveal">
+          <article class="compare-card compare-old glass-card reveal reveal-left">
             <div class="compare-badge old">Operación Tradicional (Manual)</div>
             <h3>Lo que hoy frena tus ventas</h3>
             <ul class="compare-list">
@@ -243,7 +242,7 @@
             </ul>
           </article>
 
-          <article class="compare-card compare-new glass-card reveal">
+          <article class="compare-card compare-new glass-card reveal reveal-right">
             <div class="compare-badge new">Operación con Conectando IA + Maylo</div>
             <h3>Tu negocio vendiendo sin pausa</h3>
             <ul class="compare-list">
@@ -330,7 +329,7 @@
             </article>
           </div>
 
-          <div class="maylo-video-wrap reveal">
+          <div class="maylo-video-wrap reveal reveal-scale">
             <div class="media-card glass-card">
               <div class="media-topbar">
                 <span class="live-pill cyan">
@@ -364,14 +363,15 @@
          ========================================================= -->
     <section class="section" id="exhibicion">
       <div class="container">
-        <div class="showcase-banner glass-card reveal">
+        <div class="showcase-banner glass-card reveal reveal-scale">
           <div class="showcase-text">
-            <span class="section-eyebrow">DEMOSTRACIÓN CONTROLADA &bull; BOT DE EXHIBICIÓN</span>
-            <h2>Interactúa con Maylo desde la burbuja flotante</h2>
+            <span class="section-eyebrow">CONSULTORÍA EN VIVO &bull; AUTOMATIZACIÓN A TU MEDIDA</span>
+            <h2>Conversa con Maylo y diseña la solución con IA que necesitas</h2>
             <p>
-              Para garantizar infraestructura dedicada de alto rendimiento, no desarrollamos bots gratuitos
-              a medida antes del cierre. Puedes probar en vivo cómo cotiza, consulta inventario y agenda
-              abriendo el chat flotante de <strong>Maylo</strong> aquí abajo a la derecha.
+              Ya sea para escalar las ventas de tu empresa con <strong>Maylo IA</strong>, implementar herramientas como
+              <strong>Némesis 2 CRM</strong> o <strong>Visual Cut</strong>, o crear un programa con inteligencia
+              artificial para una necesidad cotidiana o familiar, puedes consultarlo ahora mismo desde la burbuja
+              flotante aquí abajo a la derecha.
             </p>
           </div>
           <div class="showcase-actions">
@@ -392,11 +392,12 @@
     <section class="section" id="pilares">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow">ECOSISTEMA CONECTANDO IA</span>
-          <h2>Más que un bot: integramos compañías al futuro comercial</h2>
+          <span class="section-eyebrow">CONECTANDO IA &bull; DESARROLLO, MERCADEO Y AUTOMATIZACIÓN</span>
+          <h2>Más que un bot: desarrollamos inteligencia artificial para tu negocio y tu día a día</h2>
           <p>
-            Conectando IA articula herramientas de inteligencia artificial y tecnología desarrollada por
-            <strong>LOGYX Studio</strong> para impulsar productos y servicios de terceros sin límites.
+            Conectando IA diseña programas e integraciones con inteligencia artificial &mdash;junto a nuestro
+            producto estrella <strong>Maylo IA</strong> de <strong>LOGYX Studio</strong>&mdash; para automatizar
+            ventas, operación comercial y soluciones cotidianas.
           </p>
         </div>
 
@@ -408,8 +409,8 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
               </span>
             </div>
-            <h3>Inteligencia Artificial</h3>
-            <p>Agentes conversacionales entrenados para vender, cotizar y atender con lenguaje natural.</p>
+            <h3>Agentes IA 24/7 (Maylo)</h3>
+            <p>Nuestro producto principal: atención natural en WhatsApp Business que cotiza, verifica pagos y agenda sin pausas.</p>
           </article>
 
           <article class="pillar-card glass-card reveal">
@@ -419,8 +420,8 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
               </span>
             </div>
-            <h3>Productos de Terceros</h3>
-            <p>Soluciones adaptadas para talleres de celulares, retail, calzado, galerías de muebles y servicios.</p>
+            <h3>Software Comercial Propio</h3>
+            <p>Desarrollamos e integramos aplicativos como Némesis 2 CRM y Visual Cut para acelerar ventas, seguimiento y contenido.</p>
           </article>
 
           <article class="pillar-card glass-card reveal">
@@ -430,8 +431,8 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
               </span>
             </div>
-            <h3>Ventas Automatizadas</h3>
-            <p>Operación 24/7 que convierte consultas en pedidos confirmados y agendas organizadas.</p>
+            <h3>IA para el Día a Día</h3>
+            <p>Creamos soluciones cotidianas y familiares &mdash;como Social Link para turnos y control de medicamentos&mdash; automatizando rutinas reales.</p>
           </article>
 
           <article class="pillar-card glass-card reveal">
@@ -441,8 +442,8 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               </span>
             </div>
-            <h3>Más Oportunidades</h3>
-            <p>Escalabilidad comercial para empresas en el Valle de Aburrá y toda Colombia.</p>
+            <h3>Mercadeo y Distribución</h3>
+            <p>Combinamos fuerza comercial en calle, eventos y tecnología para posicionar productos de terceros en el Valle de Aburrá y Colombia.</p>
           </article>
 
           <article class="pillar-card glass-card pillar-highlight reveal">
@@ -452,8 +453,148 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               </span>
             </div>
-            <h3>Tu Éxito, Nuestra Misión</h3>
-            <p>Acompañamiento real enfocado en retorno comercial, no en promesas vacías.</p>
+            <h3>Automatización Sin Límites</h3>
+            <p>Si un proceso en tu empresa o en tu vida diaria se puede automatizar, lo diseñamos, integramos y acompañamos hasta dar resultados reales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 5B: VISTA PREVIA DEL ECOSISTEMA CON DANTE
+         ========================================================= -->
+    <section class="section eco-bridge-section" id="ecosistema-preview">
+      <div class="container">
+        <div class="eco-bridge-card glass-card reveal reveal-scale">
+          <div class="eco-bridge-visual">
+            <div class="eco-bridge-ring" aria-hidden="true"></div>
+            <img
+              src="assets/dante-loto.png"
+              alt="Dante, Inteligencia Suprema de Conectando IA"
+              class="eco-bridge-dante"
+              width="230"
+              height="230"
+              loading="lazy"
+            />
+            <div class="eco-bridge-tag">
+              <span>INTELIGENCIA SUPREMA &bull; DANTE</span>
+            </div>
+          </div>
+
+          <div class="eco-bridge-content">
+            <span class="section-eyebrow">ECOSISTEMA EN VIVO &bull; DANTE + 5 HERRAMIENTAS</span>
+            <h2>
+              Un solo ecosistema conectado con <span class="gradient-text">Dante al mando</span>
+            </h2>
+            <p class="eco-bridge-desc">
+              Unimos ventas, edición de video, cuidado familiar y administración de conjuntos residenciales bajo un mismo ecosistema fácil de usar.
+            </p>
+
+            <div class="eco-bridge-modules">
+              <a href="ecosistema.html?app=nemesis-crm#descargas-ecosistema" class="eco-bridge-mod">
+                <img src="assets/icon-nemesis.png" alt="Némesis 2 CRM" width="38" height="38" loading="lazy" />
+                <div>
+                  <strong>Némesis 2 CRM</strong>
+                  <span>Demo interactiva y descarga</span>
+                </div>
+              </a>
+
+              <a href="ecosistema.html?app=maylo-ia#descargas-ecosistema" class="eco-bridge-mod">
+                <img src="assets/icon-maylo.png" alt="Maylo IA 24/7" width="38" height="38" loading="lazy" />
+                <div>
+                  <strong>Maylo IA 24/7</strong>
+                  <span>Ficha y demo de 24 horas</span>
+                </div>
+              </a>
+
+              <a href="ecosistema.html?app=social-link#descargas-ecosistema" class="eco-bridge-mod">
+                <img src="assets/icon-social-link.png" alt="Social Link" width="38" height="38" loading="lazy" />
+                <div>
+                  <strong>Social Link</strong>
+                  <span>Organización familiar y alertas</span>
+                </div>
+              </a>
+
+              <a href="ecosistema.html?app=visual-cut#descargas-ecosistema" class="eco-bridge-mod">
+                <img src="assets/icon-visual-cut.png" alt="Visual Cut" width="38" height="38" loading="lazy" />
+                <div>
+                  <strong>Visual Cut</strong>
+                  <span>Editor de video &bull; Demo local</span>
+                </div>
+              </a>
+
+              <a href="ecosistema.html?app=urban#descargas-ecosistema" class="eco-bridge-mod eco-bridge-mod-featured">
+                <img src="assets/icon-urban.png" alt="Urban" width="38" height="38" loading="lazy" />
+                <div>
+                  <strong>Urban &middot; Conjuntos Residenciales</strong>
+                  <span>Demo web y celular lista para abrir</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <a href="ecosistema.html" class="btn btn-eco btn-lg">
+                <span class="eco-dot" aria-hidden="true"></span>
+                Explorar Ecosistema IA completo
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 5C: SOCIOS COMERCIALES
+         ========================================================= -->
+    <section class="section partners-section" id="socios-comerciales">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">ALIANZAS ESTRATÉGICAS &bull; CONECTANDO IA</span>
+          <h2>Nuestros <span class="gradient-text">socios comerciales</span></h2>
+          <p>
+            Marcas, aliados tecnológicos y empresas con las que impulsamos productos, integramos inteligencia artificial y abrimos nuevos mercados.
+          </p>
+        </div>
+
+        <div class="partners-grid">
+          <article class="partner-card glass-card reveal">
+            <div class="partner-top">
+              <div class="partner-mark" aria-hidden="true">LS</div>
+              <span class="partner-badge">ALIADO TECNOLÓGICO</span>
+            </div>
+            <h3>LOGYX Studio</h3>
+            <span class="partner-sub">Motor tecnológico de Maylo IA</span>
+            <p>
+              Alianza tecnológica oficial detrás de nuestro empleado digital 24/7 en WhatsApp Business con respaldo multimodal y blindaje legal.
+            </p>
+          </article>
+
+          <article class="partner-card partner-slot glass-card reveal">
+            <div class="partner-top">
+              <div class="partner-mark partner-mark-dim" aria-hidden="true">+</div>
+              <span class="partner-badge">ESPACIO PARA ALIADO</span>
+            </div>
+            <h3>Próximo socio comercial</h3>
+            <span class="partner-sub">Marca o empresa integrada</span>
+            <p>
+              Espacio listo para incorporar marcas y empresas aliadas cuyos productos o servicios distribuimos e integramos con inteligencia artificial.
+            </p>
+          </article>
+
+          <article class="partner-card partner-cta glass-card reveal">
+            <div class="partner-top">
+              <div class="partner-mark" aria-hidden="true">&#10022;</div>
+              <span class="partner-badge">ÚNETE A LA RED</span>
+            </div>
+            <h3>¿Quieres ser nuestro socio comercial?</h3>
+            <span class="partner-sub">Distribución omnicanal + IA a medida</span>
+            <p>
+              Conecta tu producto o empresa a nuestra fuerza comercial en calle, pauta inteligente y desarrollo de automatizaciones.
+            </p>
+            <div class="partner-cta-action">
+              <a href="#agendar" class="btn btn-outline btn-sm">Postular mi marca</a>
+            </div>
           </article>
         </div>
       </div>
@@ -464,14 +605,14 @@
          ========================================================= -->
     <section class="section" id="agendar">
       <div class="container">
-        <div class="contact-wrapper glass-card reveal">
+        <div class="contact-wrapper glass-card reveal reveal-scale">
           <div class="contact-info">
             <img src="assets/logo-conectando-ia.jpg" alt="Logo Conectando IA" class="contact-logo" />
-            <span class="section-eyebrow">LLAMADA CONSULTIVA COMERCIAL</span>
-            <h2>Integra tu empresa con Conectando IA y Maylo</h2>
+            <span class="section-eyebrow">CONSULTORÍA Y DESARROLLO A MEDIDA</span>
+            <h2>Lleva la inteligencia artificial a tu empresa o proyecto</h2>
             <p>
-              Agenda una llamada consultiva directa para evaluar tu volumen de chats, catálogo o taller
-              y definir el plan de implementación ideal para tu negocio.
+              Agenda una llamada consultiva para implementar a Maylo IA, integrar nuestras herramientas del ecosistema
+              o desarrollar un sistema automatizado para tu negocio o necesidad cotidiana.
             </p>
             <div class="contact-meta">
               <div><strong>Plataforma:</strong> conectandoia.com</div>
@@ -594,7 +735,7 @@
   </div>
 
   <script src="maylo-key.local.js"></script>
-  <script src="script.js?v=2.9"></script>
-  <script src="fondo-flujo.js"></script>
+  <script src="script.js?v=3.2"></script>
+  <script src="fondo-flujo.js?v=2.3"></script>
 </body>
 </html>

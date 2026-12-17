@@ -1,8 +1,8 @@
 # Punto de Control — Ecosistema Conectando IA + Superagente Dante
-> **Fecha:** 3 de diciembre de 2026
-> **Respaldo local actual:** `checkpoints/checkpoint-11/`
-> **Respaldo publicado anterior:** `checkpoints/checkpoint-9/`
-> **Estado:** **Publicado en GitHub Pages (`v=2.8`)**
+> **Fecha:** 16 de diciembre de 2026
+> **Respaldo local actual:** `checkpoints/checkpoint-14/`
+> **Respaldo publicado anterior:** `checkpoints/checkpoint-11/`
+> **Estado:** **Ajuste 3.4 + Módulo 05 Urban (Publicado en GitHub Pages; `v=2.11` en `ecosistema.js`, `v=3.2` en `script.js`, `v=3.4` en `styles.css`)**
 
 ---
 
@@ -15,9 +15,13 @@
   - En `ecosistema.css`: `pointer-events: none` en las etiquetas laterales `.eco-floating-spec` y `z-index: 6` en `.eco-dante-wrap` para que nada tape ni bloquee los clics sobre las esferas; aros de luz 2D acelerados por GPU; esferas `72×72` con etiquetas siempre visibles; e íconos optimizados `192×192` (`assets/icon-nemesis.png`, `assets/icon-maylo.png`, `assets/icon-social-link.png`).
 - **Módulos de Descargas & Órbita de Dante (`ecosistema.js` + `assets/dante-perfil.json`):**
   - **Módulo 01 — Némesis 2 · CRM Comercial:** Demo `descargas/Nemesis_2_Demo.zip` y vista rápida `demos/nemesis-2-demo/index.html`.
-  - **Módulo 02 — Maylo IA · Empleado Digital 24/7:** Presentación técnica multimodal (3 modelos IA en cascada, voz/fotos, Google Drive, verificación bancaria real y 2 meses de adecuación) con botón directo **`Solicitar Demo de 24 Horas`** conectado a Maylo en vivo.
-  - **Módulo 03 — Social Link · Organización Familiar y Alertas:** Nueva edición **Demo 100% Local** con datos ficticios precargados en `demos/social-link-demo/index.html` y paquete `descargas/Social_Link_Demo.zip` (`311 KB`), sin comunicación externa ni nube, y con las opciones de CRM / Google Drive y exportación CSV **visibles pero deshabilitadas**.
-  - Las **3 esferas de Dante** en el hero enlazan ahora directamente con estos 3 módulos reales.
+  - **Módulo 02 — Maylo IA · Empleado Digital 24/7:** Presentación técnica multimodal (3 modelos IA en cascada, voz/fotos, Google Drive, verificación bancaria real y 2 meses de adecuación); botones **`Solicitar Demo de 24 Horas ↗`** y **`Consultar arquitectura con Maylo ↗`** enlazados directo a `https://maylo.logyxco.com/demo/`.
+  - **Módulo 03 — Social Link · Organización Familiar y Alertas:** Demo **100% Local** con datos ficticios precargados en `demos/social-link-demo/index.html` y `descargas/Social_Link_Demo.zip` (`311 KB`), sin nube/red y con CRM/Google Drive/CSV deshabilitados.
+  - **Módulo 04 — Visual Cut · Editor de Video Inteligente:** Demo **100% Local** compilada en `demos/visual-cut-demo/index.html` y `descargas/Visual_Cut_Demo.zip` (`234 KB`) con logo oficial `assets/icon-visual-cut.png` en la órbita de Dante y vista previa en portada; permite editar en timeline multicapa, usar transiciones en cursor rojo y formatos YouTube/TikTok, bloqueando **Guardar proyecto**, **Exportar video/SRT** y **Abrir desde Google Drive**.
+  - **Módulo 05 — Urban · Administración de Conjuntos (Resident Manager Software):** Demo web y móvil publicada en `https://androitecni-cmd.github.io/urban-demo/` y paquete descargable en `descargas/Urban_Demo_Web.zip` (`676 KB`) con logo oficial `assets/icon-urban.png` en la 5.ª esfera de Dante y enlace directo en portada (`index.html?app=urban`).
+  - **Flujo «Versión completa» en Maylo:** al pulsar `Versión completa` en **Némesis 2 CRM**, **Social Link**, **Visual Cut** o **Urban**, Maylo invita a dejar datos para que un asesor cotice a medida.
+  - **Enfoque ampliado (Ajuste 3.4):** textos de `ecosistema.html`, `ecosistema.js`, portada (`#socios-comerciales`, `#pilares`, `#exhibicion`) y agente `Maylo` actualizados para proyectar a **Conectando IA** como desarrolladora de programas e integraciones IA para mercadeo y vida cotidiana.
+  - Las **5 esferas de Dante** en el hero enlazan ahora directamente con estos 5 módulos reales.
 
 ## 2. Némesis 2 (`v3.4`) + Acceso de Mateo Corregido (Publicado en Firebase)
 - **URL en vivo:** `https://mis-ventas-fd46c.web.app`

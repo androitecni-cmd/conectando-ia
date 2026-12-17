@@ -203,3 +203,57 @@ Todos los colores principales están centralizados en `:root` al inicio de `styl
   - **Módulo 02 (`maylo-ia`):** Ficha técnica de **Maylo IA** con especificaciones de sus 3 modelos en cascada y botón **`Solicitar Demo de 24 Horas`**.
   - **Módulo 03 (`social-link`):** Demo interactiva **100% local y aislada** en `demos/social-link-demo/` y `descargas/Social_Link_Demo.zip` (`311 KB`), con datos ficticios de prueba guardados solo en `localStorage`, alarma sonora de prueba funcional (`8:00 AM / -24h`), sin nube/red ni botón de compartir, y opciones de CRM / Google Drive / CSV **visibles pero deshabilitadas**.
 - **Cómo agregar una herramienta nueva:** añadir un objeto a `APLICATIVOS_ECOSISTEMA` en `ecosistema.js`; su esfera aparece sola en la órbita de Dante.
+
+---
+
+## 10. Checkpoint 12 y Ajuste 3.2 — Transiciones, Fluidez de Video y Vista Previa del Ecosistema (16 dic 2026 · Solo local)
+
+- **Respaldo reversible creado antes de editar:** `checkpoints/checkpoint-12/` (copia exacta de los archivos HTML, CSS, JS y documentación previos a esta edición).
+  - Para revertir en un paso si algún ajuste visual no agrada: copiar los archivos de `checkpoints/checkpoint-12/` sobre la raíz de `d:\IA\Landing page`.
+- **Estado de publicación:** aplicado **únicamente en local** (pendiente de revisión visual antes de subir a GitHub Pages).
+- **Cambios incluidos (`index.html`, `styles.css?v=3.1`, `script.js?v=3.0`, `fondo-flujo.js?v=2.3`, `ecosistema.html`):**
+  1. **Transición suave entre Portada y Ecosistema IA:** cortina `.page-transition-veil` en `script.js` y `styles.css` para enlaces internos entre `index.html` y `ecosistema.html` (conservando anclas como `#descargas-ecosistema` o `#agendar`, limpiándose en `pageshow` y respetando `prefers-reduced-motion`).
+  2. **Activación inteligente y rendimiento de video (`#mayloHeroVideo` + `fondo-flujo.js`):**
+     - `#mayloHeroVideo` inicia sin `autoplay` (`preload="metadata"`) para no competir en la carga inicial con el video de portada y se enciende (`.stage-awake`) con su rutina justo cuando la Sección 2 entra en pantalla (`IntersectionObserver`, pausando animaciones fuera de vista con `.stage-offscreen`).
+     - `fondo-flujo.js` limita su canvas a ~20 FPS mientras un `<video controls>` principal está en reproducción, se pausa cuando la pestaña queda oculta (`document.hidden`) y dibuja un cuadro estático bajo `prefers-reduced-motion`.
+  3. **Coreografía de transiciones y coherencia visual en portada (`styles.css?v=3.1`):**
+     - Entrada encontrada en **Problema vs. Solución** (`.reveal-left` / `.reveal-right` en escritorio) y escala suave (`.reveal-scale`) en bloques clave, manteniendo `100%` propiedades GPU (`transform`/`opacity`).
+     - Separadores luminosos sutiles entre secciones (`.section::before`), clase `.navbar.scrolled`, y armonización tipográfica con `JetBrains Mono` en etiquetas y numeradores (`section-eyebrow`, `spotlight-tag`, `compare-badge`, `media-tag`, `cap-icon`, `pillar-num`).
+     - Grilla editorial simétrica de 6 columnas para los **5 Pilares** (`.pillars-grid`: 3 arriba + 2 abajo llenando el ancho completo).
+     - Apertura más orgánica del chat flotante de **Maylo** (`.maylo-panel`) y pulso de foco (`.focus-pulse`) al navegar hacia `#agendar`.
+  4. **Nueva Vista Previa del Ecosistema (`#ecosistema-preview` en `index.html`):** franja visual puente entre Pilares y Agendar con **Dante** (`assets/dante-loto.png`) y enlaces directos a **Némesis 2 CRM**, **Maylo IA 24/7** y **Social Link** hacia `ecosistema.html#descargas-ecosistema`.
+  5. **Corrección menor de texto autorizada:** reemplazo de la coma suelta al cierre del titular principal `<h1>` (`"que manejas,"` → `"que manejas."`), manteniendo intactos todos los demás textos aprobados.
+
+---
+
+## 11. Checkpoint 13 y Ajuste 3.3 — Flujo «Versión Completa» en Maylo + Visual Cut Demo Local (16 dic 2026 · Solo local)
+
+- **Respaldo reversible previo:** `checkpoints/checkpoint-13/` (incluye `index.html`, `styles.css`, `script.js`, `ecosistema.html`, `ecosistema.js`, `assets/dante-perfil.json`, `DOCUMENTACION.md` y `ESTADO_ECOSISTEMA_DANTE.md`).
+- **Estado de publicación:** aplicado **únicamente en local** (pendiente de revisión antes de publicar).
+- **1. Respuesta de Maylo para «Versión completa» (`script.js?v=3.1` + `ecosistema.js?v=2.9`):**
+  - Al pulsar el botón **`Versión completa ↗`** desde **Némesis 2 CRM**, **Social Link** o **Visual Cut** en `ecosistema.html`, `window.abrirMayloConPrompt(prompt, respuestaDirecta)` responde de inmediato sin pasar tarifas de Maylo ni inventar precios:
+    > *"¡Excelente! Puedes conseguir la versión completa de [aplicativo]. Déjanos tus datos (tu nombre, negocio y número de WhatsApp) aquí mismo y un asesor se comunicará contigo para poder cotizarte mejor."*
+  - El prompt maestro (sección `F`) y el motor local de respaldo también quedan alineados para responder en la misma línea si el visitante pregunta abiertamente en el chat por la versión completa de **Némesis 2 CRM**, **Visual Cut** o **Social Link**.
+- **2. Integración completa de Visual Cut (Módulo 04 + 4.ª esfera en Dante + portada):**
+  - Logo oficial copiado a `assets/logo-visual-cut.png` e ícono liviano `192×192` generado en `assets/icon-visual-cut.png`.
+  - Agregado como **Módulo 04 (`visual-cut`)** en `ecosistema.js`, 4.ª esfera en la órbita de **Dante**, herramienta registrada en `assets/dante-perfil.json` (con copias sincronizadas en `d:\IA\mailo\DANTE_PERFIL.json` y `d:\IA\mailo\Némesis 2\dante-perfil.json`) y 4.ª tarjeta en `#ecosistema-preview` de `index.html` (grilla simétrica 2×2).
+  - **Demo 100% local y sanitizada de Visual Cut:** compilada desde copia aislada en `demos/visual-cut-demo/` y empaquetada en `descargas/Visual_Cut_Demo.zip` (`234 KB`), compatible tanto en servidor web como por doble clic (`Abrir_Visual_Cut_Demo.bat` / `index.html`):
+    - Entra directo sin pantalla de login y sin credenciales privadas ni modelos locales/pesados.
+    - Bloquea con aviso de Versión Demo las funciones de **Guardar proyecto (`.json`)**, **Exportar video / subtítulos SRT** y **Abrir cualquier archivo desde Google Drive** (tanto en el menú Abrir como en la barra lateral).
+
+---
+
+## 12. Checkpoint 14 y Ajuste 3.4 — Enlaces a Maylo Live Demo, Enfoque Integral de Conectando IA y Cápsula «Socios Comerciales» (16 dic 2026 · Solo local)
+
+- **Respaldo reversible previo:** `checkpoints/checkpoint-14/` (`index.html`, `styles.css`, `script.js`, `ecosistema.html`, `ecosistema.js`, `assets/dante-perfil.json`, `DOCUMENTACION.md` y `ESTADO_ECOSISTEMA_DANTE.md`).
+- **Estado de publicación:** aplicado **únicamente en local** (pendiente de revisión antes de publicar).
+- **1. Accesos directos a la demo en vivo de Maylo (`https://maylo.logyxco.com/demo/`):**
+  - Portada (`index.html`): *Probar a Maylo en vivo* (`#openMayloFromSpotlight`) ahora enlaza directo en pestaña nueva (mientras `#openMayloFromSection` conserva el chat flotante local).
+  - Ecosistema (`ecosistema.html` + `ecosistema.js`): *Solicitar Demo de 24 Horas ↗* (`#btnAppDemo24h`), *Consultar arquitectura con Maylo ↗* (`#btnAppMayloArch`), *Simular esta arquitectura en vivo con Maylo ↗* (`#btnSimularSector`) e *Iniciar diagnóstico en vivo con Maylo ↗* (`#btnDiagnosticoMaylo`) abren directo `https://maylo.logyxco.com/demo/`.
+  - Se conserva intacto el flujo **Versión completa ↗** en **Némesis 2 CRM**, **Social Link** y **Visual Cut**.
+- **2. Nueva cápsula y sección «Socios comerciales» en portada (`index.html` + `styles.css?v=3.3`):**
+  - En la barra superior se reemplazó *Demostración* por la cápsula `.nav-partners-pill` (**Socios comerciales**), dejando intactos *Ecosistema IA ↗* y *Distribuye con nosotros*.
+  - Creada la sección `#socios-comerciales` antes de `#agendar` con tarjeta inicial de **LOGYX Studio**, espacio preparado para nuevos aliados comerciales y acceso de postulación hacia `#agendar`.
+- **3. Renovación integral de textos y conocimiento del agente (`ecosistema.html`, `ecosistema.js`, `index.html`, `script.js?v=3.2`, `assets/dante-perfil.json`):**
+  - Sin alterar el Hero ni la Sección 2 de **Maylo** ni sus videos, se renovaron los textos del Ecosistema y secciones redundantes de la portada para reflejar la identidad completa de **Conectando IA**: empresa de desarrollo de programas e integraciones con IA aplicados al mercadeo, empresas y soluciones cotidianas del día a día (como **Social Link** para familia y medicamentos), manteniendo a **Maylo IA** como producto estrella bajo **Dante**.
+  - Actualizado `construirPromptMaestro()` y el respaldo offline en `script.js` + `assets/dante-perfil.json` (y sus espejos en `d:\IA\mailo\`) para que el agente comunique e impulse también desarrollos con IA a medida.

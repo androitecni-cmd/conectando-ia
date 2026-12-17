@@ -1,0 +1,22 @@
+﻿====================================================================
+  VISUAL CUT — EDICION DEMO 100% LOCAL (CONECTANDO IA)
+====================================================================
+
+Como abrir esta demostracion:
+  - Haz doble clic en "Abrir_Visual_Cut_Demo.bat" o en "index.html".
+  - Funciona directamente en tu navegador, sin instalacion ni conexion.
+
+Funciones activas en esta Demo:
+  - Importar videos, audios e imagenes locales desde tu equipo.
+  - Edicion en timeline multicapa, zoom, recorte y vista previa en vivo.
+  - Transiciones guiadas directamente por el cursor rojo.
+  - Formatos rapidos YouTube (16:9 Full HD) y TikTok (9:16 Vertical).
+  - Abrir respaldos de proyecto (.json) desde tu equipo.
+
+Funciones reservadas para la Version Completa (bloqueadas aqui):
+  - Guardar proyecto (.json)
+  - Exportar video final (.webm) y exportar subtitulos (.srt)
+  - Abrir o sincronizar archivos desde Google Drive
+
+Para adquirir la version completa de Visual Cut para tu empresa o
+estudio, contactanos a traves de Conectando IA o desde el chat de Maylo.

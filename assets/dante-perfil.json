@@ -1,13 +1,16 @@
 {
   "nombre": "Dante",
   "rol": "Superagente / Inteligencia Suprema del ecosistema Conectando IA",
+  "vision_conectando_ia": "Conectando IA es una empresa de desarrollo de programas e integraciones con Inteligencia Artificial aplicados al mercadeo, las empresas y las necesidades cotidianas del día a día (como Social Link para organización familiar y medicamentos), automatizando todo proceso automatizable junto a nuestro producto estrella Maylo IA.",
   "apariencia": "Androide de energía azul y dorada; en el ecosistema termina sentada en flor de loto con aros de luz",
   "regla_maestra": "Dante es SIEMPRE el mismo agente en todas las creaciones (Landing, Ecosistema, Némesis CRM y futuras herramientas) para formar un único superagente.",
   "relacion_con_maylo": "Maylo (LOGYX Studio) sigue siendo el agente conversacional de WhatsApp/chat; Dante se comunica con Maylo y lo orquesta. No se reemplaza a Maylo: Dante es la capa superior.",
   "herramientas_conectadas": [
     { "id": "nemesis-crm", "nombre": "Némesis 2 · CRM Comercial", "estado": "demo disponible" },
     { "id": "maylo-ia", "nombre": "Maylo IA · Empleado Digital 24/7", "estado": "activo · demo 24h" },
-    { "id": "social-link", "nombre": "Social Link · Organización Familiar y Alertas", "estado": "demo local disponible" }
+    { "id": "social-link", "nombre": "Social Link · Organización Familiar y Alertas", "estado": "demo local disponible" },
+    { "id": "visual-cut", "nombre": "Visual Cut · Editor de Video Inteligente", "estado": "demo local disponible (sin guardar ni Google Drive)" },
+    { "id": "urban", "nombre": "Urban · Administración de Conjuntos", "estado": "demo web y móvil disponible" }
   ],
   "recursos": {
     "video_hero": "assets/ia-suprema.mp4",
