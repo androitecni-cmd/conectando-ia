@@ -411,26 +411,28 @@ document.addEventListener("DOMContentLoaded", () => {
       categoria: "Control de torres, residentes, comunicados y solicitudes desde web y celular",
       disponible: true,
       estadoTexto: "DEMO EN VIVO",
-      version: "VERSIÓN WEB Y CELULAR · DESCARGA ZIP 676 KB",
+      version: "WEB, CELULAR Y PÁGINA OFICIAL · ZIP 715 KB",
       videoSrc: "",
       videoChromaVerde: false,
       logoSrc: "assets/icon-urban.png",
       etiquetaEscenario: "URBAN · RESIDENT MANAGER SOFTWARE — DEMO EN LÍNEA",
       descripcion:
-        "Aplicación diseñada para administrar conjuntos residenciales, edificios y copropiedades de forma fácil y ordenada. Visualiza el mapa de tus torres y apartamentos por colores, consulta la ficha de cada vivienda con vehículos y mascotas, envía comunicados con confirmación de lectura y atiende peticiones (PQRS). Ábrela directo en línea o instálala en el celular de los residentes.",
+        "Aplicación diseñada para administrar conjuntos residenciales, edificios y copropiedades de forma fácil y ordenada. Visualiza el mapa de tus torres y apartamentos por colores, gestiona reservas de zonas comunes sin cruces, consulta la ficha de cada vivienda con vehículos y mascotas, envía comunicados con confirmación de lectura y atiende solicitudes (PQRS). Explora su página oficial, ábrela en línea o instálala en el celular.",
       especificaciones: [
         "Mapa Visual por Torres y Pisos",
+        "Zonas Comunes y Reservas",
         "Ficha Completa de cada Apto",
         "Comunicados y PQRS en Vivo",
         "Web y App para el Celular",
         "4 Perfiles (Admin, Portería y Vecinos)"
       ],
       tipoCta: "web-demo",
+      landingUrl: "https://androitecni-cmd.github.io/urban/",
       zipUrl: "descargas/Urban_Demo_Web.zip",
       zipNombre: "Urban_Demo_Web.zip",
       previewUrl: "https://androitecni-cmd.github.io/urban-demo/",
       notaPie:
-        "Ábrela al instante desde tu navegador o celular (elige cualquiera de los 4 perfiles sin contraseña), o descarga el ZIP para probarla en tu computador.",
+        "Visita la página comercial oficial de Urban, abre la demo interactiva en línea con los 4 perfiles sin contraseña o descarga el archivo ZIP para tu computador.",
       promptMaylo:
         "Hola Maylo, probé la demo de Urban en el Ecosistema y quiero conocer cómo implementar la versión completa para administrar mi conjunto residencial.",
       respuestaDirectaMaylo:
@@ -540,7 +542,23 @@ document.addEventListener("DOMContentLoaded", () => {
           Agendar llamada consultiva
         </a>`;
     } else if (app.tipoCta === "web-demo") {
-      ctaRow.innerHTML = `
+      if (app.landingUrl) {
+        ctaRow.innerHTML = `
+        <a href="${app.landingUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppOpenLanding">
+          &#127760; Ver Página Oficial de Urban &#8599;
+        </a>
+        <a href="${app.previewUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppOpenLiveDemo">
+          Probar Demo en Vivo &#8599;
+        </a>
+        <a href="${app.zipUrl}" download="${app.zipNombre}" class="eco-btn-ghost">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Descargar Demo (.zip)
+        </a>
+        <button type="button" class="eco-btn-ghost" id="btnAppMayloInfo">
+          Versión completa &#8599;
+        </button>`;
+      } else {
+        ctaRow.innerHTML = `
         <a href="${app.previewUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppOpenLiveDemo">
           &#128640; Abrir Demo en Vivo &#8599;
         </a>
@@ -551,6 +569,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <button type="button" class="eco-btn-ghost" id="btnAppMayloInfo">
           Versión completa &#8599;
         </button>`;
+      }
     } else if (app.disponible && app.zipUrl) {
       ctaRow.innerHTML = `
         <a href="${app.zipUrl}" download="${app.zipNombre}" class="eco-btn-download">
