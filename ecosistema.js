@@ -536,32 +536,16 @@ document.addEventListener("DOMContentLoaded", () => {
       .join("");
 
     if (app.tipoCta === "maylo-demo") {
-      if (app.landingUrl) {
-        ctaRow.innerHTML = `
-        <a href="${app.landingUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppOpenLanding">
-          &#127760; ${app.landingLabel || "Ver Página Oficial de Maylo IA"} &#8599;
-        </a>
-        <a href="${MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppDemo24h">
-          &#9889; Solicitar Demo de 24 Horas &#8599;
-        </a>
-        <a href="${MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppMayloArch">
-          Consultar arquitectura con Maylo &#8599;
-        </a>
-        <a href="index.html#agendar" class="eco-btn-ghost">
-          Agendar llamada consultiva
-        </a>`;
-      } else {
-        ctaRow.innerHTML = `
+      ctaRow.innerHTML = `
         <a href="${MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppDemo24h">
           &#9889; Solicitar Demo de 24 Horas &#8599;
         </a>
-        <a href="${MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppMayloArch">
-          Consultar arquitectura con Maylo &#8599;
+        <a href="${app.landingUrl || MAYLO_DEMO_URL}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppOpenLanding">
+          &#127760; Ir a la Página Oficial de Maylo IA &#8599;
         </a>
         <a href="index.html#agendar" class="eco-btn-ghost">
           Agendar llamada consultiva
         </a>`;
-      }
     } else if (app.tipoCta === "web-demo") {
       if (app.landingUrl) {
         const esDemoExterna = /^https?:\/\//i.test(app.previewUrl || "");
