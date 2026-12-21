@@ -394,11 +394,14 @@ document.addEventListener("DOMContentLoaded", () => {
         "Timeline Multicapa en Vivo",
         "Demo Sin Guardar ni Drive"
       ],
+      tipoCta: "web-demo",
+      landingUrl: "https://androitecni-cmd.github.io/visual-cut/",
+      landingLabel: "Ver Página Oficial de Visual Cut",
       zipUrl: "descargas/Visual_Cut_Demo.zip",
       zipNombre: "Visual_Cut_Demo.zip",
       previewUrl: "demos/visual-cut-demo/index.html",
       notaPie:
-        "Descomprime el ZIP y abre 'Abrir_Visual_Cut_Demo.bat' o 'index.html'. Las funciones de guardar, exportar y abrir archivos desde Google Drive están bloqueadas en la demo y se activan en la versión completa.",
+        "Visita la página oficial de Visual Cut, prueba el editor interactivo en el navegador o descarga el archivo ZIP para abrirlo en tu computador.",
       promptMaylo:
         "Hola Maylo, probé la Demo de Visual Cut en el Ecosistema y quiero adquirir la versión completa.",
       respuestaDirectaMaylo:
@@ -543,13 +546,19 @@ document.addEventListener("DOMContentLoaded", () => {
         </a>`;
     } else if (app.tipoCta === "web-demo") {
       if (app.landingUrl) {
+        const esDemoExterna = /^https?:\/\//i.test(app.previewUrl || "");
+        const textoDemo = esDemoExterna ? "Probar Demo en Vivo" : "Vista rápida en navegador";
         ctaRow.innerHTML = `
         <a href="${app.landingUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-download" id="btnAppOpenLanding">
-          &#127760; Ver Página Oficial de Urban &#8599;
+          &#127760; ${app.landingLabel || "Ver Página Oficial de Urban"} &#8599;
         </a>
-        <a href="${app.previewUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppOpenLiveDemo">
-          Probar Demo en Vivo &#8599;
-        </a>
+        ${
+          app.previewUrl
+            ? `<a href="${app.previewUrl}" target="_blank" rel="noopener noreferrer" class="eco-btn-ghost" id="btnAppOpenLiveDemo">
+                ${textoDemo} &#8599;
+              </a>`
+            : ""
+        }
         <a href="${app.zipUrl}" download="${app.zipNombre}" class="eco-btn-ghost">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Descargar Demo (.zip)
